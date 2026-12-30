@@ -1,0 +1,42 @@
+---
+import '../styles/global.css'
+import BaseLayout from '@mcptoolshop/site-theme/components/BaseLayout.astro'
+import { config } from '../site-config'
+const { hero } = config
+---
+<BaseLayout {...config} nav={[{href:'play/',label:'Play'}]}>
+  <main>
+    <div class="lead">
+      <div>
+        <strong>{hero.badge} &nbsp; / &nbsp; 1.0</strong>
+        <h1>{hero.headline}<br/><span>{hero.headlineAccent}</span></h1>
+        <p>{hero.description}</p>
+        <div class="actions">
+          <a class="start" href={hero.primaryCta.href}>{hero.primaryCta.label} →</a>
+          <a href={hero.secondaryCta.href}>{hero.secondaryCta.label}</a>
+        </div>
+      </div>
+      <a href="play/" aria-label="Play the lockhouse"><img width="860" height="440" alt="A shield bearer and an engineer at the lockhouse" src="yard.svg"/></a>
+    </div>
+    <section>
+      <div><strong>01 / Ground</strong><h2>Hold the crossing</h2><p>The gunner has picked a target. Keep both men moving, spend a round on the gate or find a way to silence the gun.</p></div>
+      <div><strong>02 / Ships</strong><h2>Keep the tow</h2><p>Your pursuer has already plotted a course. Read the closing distance and decide how much damage a delivery is worth.</p></div>
+      <div><strong>03 / Tools</strong><h2>Check the line</h2><p>Open a replay or run the Node.js bench. Inspect each opening against a fixed opponent and trace the costs back to the turn.</p></div>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+  main{max-width:1220px;margin:auto;padding:68px 24px;color:#fbf0dc}
+  .lead,section{display:grid;gap:38px;align-items:center;grid-template-columns:4fr 5fr}
+  section{grid-template-columns:repeat(3,1fr);align-items:start;border-top:1px solid #384047;margin-top:68px;padding-top:35px}
+  img{width:100%;border-radius:16px;border:1px solid #365760}
+  h1,h2{font:normal clamp(48px,6vw,90px)/1 Georgia,serif;letter-spacing:-2px;margin:22px 0}
+  h2{font-size:30px;letter-spacing:-.5px}
+  p{color:#c3d1d1;font-size:18px;line-height:1.6}
+  strong,span{color:#ffc170}
+  strong{font:700 13px monospace;text-transform:uppercase;letter-spacing:1px}
+  .actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:25px}
+  .actions a{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+  a.start{border-radius:6px;padding:12px 17px;background:#ffc170;color:#12232b;text-decoration:none}
+  @media(max-width:850px){.lead,section{grid-template-columns:1fr}main{padding-top:36px}}
+</style>

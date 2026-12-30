@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1b21">
+<title>Boss Fight · Tactics lab</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="38" viewBox="0 0 40 44" aria-hidden="true"><path fill="#ffc16e" d="M2 2h36v26L20 42 2 28z"/><path fill="#10222a" d="M8 9h6v7h3V9h6v7h3V9h6v11l-5 4v2l3 3H10l3-3v-2l-5-4z"/></svg>BOSS FIGHT <small>TACTICS LAB</small></div>
+  <nav aria-label="Encounter"><button id="ground">01 &nbsp; Ground</button><button id="ship">02 &nbsp; Ships</button></nav>
+</header>
+<main>
+  <div class="intro">
+    <div><h1 id="title"></h1><p id="goal"></p></div>
+    <div class="tools"><button id="variant"></button><button id="restart">↻ Restart</button></div>
+  </div>
+  <div class="workspace">
+    <section class="field" aria-label="Position">
+      <div class="strip"><strong id="turn"></strong><span id="intent"></span></div>
+      <div id="map"></div>
+      <div id="stats"></div>
+      <div id="last" role="status"></div><div id="note"></div>
+    </section>
+    <section class="orders" aria-label="Orders">
+      <h2 id="pick">Choose an order</h2>
+      <div id="choices"></div>
+      <div id="forecast" aria-live="polite"></div>
+      <button id="commit"></button>
+    </section>
+  </div>
+  <section class="journal">
+    <div class="line"><h2>Turn log</h2><div class="tools"><button id="rewind">Undo</button><button id="save">Save replay ↓</button><button id="load">Open replay</button><input id="file" hidden type="file" accept=".json"></div></div>
+    <p id="error" role="alert"></p>
+    <ol id="history"></ol>
+  </section>
+  <details><summary>Set up a position</summary>
+    <form id="custom"><p>Start a fresh encounter with these settings. Save any turns you want to keep first.</p>
+      <div id="fields"></div>
+      <button type="submit">Start custom position</button>
+    </form>
+  </details>
+  <details><summary>Rules and opening analysis</summary><div id="analysis"></div></details>
+</main>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

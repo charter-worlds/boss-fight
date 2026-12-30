@@ -1,0 +1,12 @@
+node_modules/
+out/
+out-pack-*/
+*.tgz
+*.log
+coverage*
+site/.astro/
+site/dist/
+.DS_Store
+.env*
+/dist/
+.polyglot-cache.json

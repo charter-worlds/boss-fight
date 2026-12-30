@@ -1,0 +1,50 @@
+{
+  "name": "boss-fight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Play and test turn-based ground engagements and ship duels with deterministic replays.",
+  "license": "MIT",
+  "author": "mcp-tool-shop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charter-worlds/boss-fight.git"
+  },
+  "homepage": "https://charter-worlds.github.io/boss-fight/",
+  "bugs": "https://github.com/charter-worlds/boss-fight/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "boss-fight": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "packages",
+    "lab",
+    "dist",
+    "scripts/build.js",
+    "CONTRIBUTING.md",
+    "HANDBOOK.md",
+    "site/src/content/docs/handbook",
+    "docs",
+    "README*.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "devDependencies": { "esbuild": "0.28.2" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prepack": "npm run build",
+    "test": "node --test --test-concurrency=2 \"test/*.test.js\"",
+    "coverage": "node --experimental-test-coverage --test-coverage-lines=90 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage.lcov --test-coverage-include=\"packages/**/*.js\" --test-coverage-include=\"src/*.js\" --test --test-concurrency=2 \"test/*.test.js\"",
+    "verify": "npm test && node src/cli.js --help && node src/cli.js analyze ground && node src/cli.js analyze ship && npm pack --dry-run",
+    "play": "node src/cli.js play"
+  }
+}
