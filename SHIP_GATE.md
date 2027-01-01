@@ -48,7 +48,7 @@
 - [x] `[all]` Dependency scanning runs in CI (ecosystem-appropriate) — executed by `npx @mcptoolshop/shipcheck ci` (D3: a recognized scanner is *configured* in CI, or dependabot is present)
 - [x] `[all]` No known high/critical vulnerabilities in any dependency tree, and Dependabot alerts are enabled — executed by `npx @mcptoolshop/shipcheck deps` (the OUTCOME: audits **every** tree incl. subtrees, not just the root; `ci` only proves a scanner is configured)
 - [ ] `[all]` SKIP: Updates are reviewed manually. Alerts and CI audits are enabled.
-- [ ] `[npm]` SKIP: GitHub archives only. The workspace is private on npm.
+- [x] `[npm]` The scoped root package includes the CLI, API, changelog, license and offline lab. The four child packages remain private.
 - [x] `[npm]` **Every publishable package** passes `npx @mcptoolshop/shipcheck pack` — `npm pack --dry-run` on each workspace package includes README.md + LICENSE and all `files[]` entries resolve (executed check, not a manual attestation; in a monorepo it verifies all packages, not just the root)
 - [x] `[npm]` `engines.node` set · `[pypi]` `python_requires` set — executed by `npx @mcptoolshop/shipcheck manifest` (D6, checked per publishable package)
 - [x] `[npm]` Lockfile committed · `[pypi]` Clean wheel + sdist build — lockfile executed by `npx @mcptoolshop/shipcheck manifest` (D7); the pypi wheel/sdist build is not yet executed
@@ -67,4 +67,4 @@
 
 ## Audit evidence
 
-Run the commands in CONTRIBUTING.md and the ShipCheck audit, manifest, security-docs, ci and deps gates. GitHub distributes the single root archive. Private workspaces are skipped by the automatic npm publish-surface discovery. Check the actual archive with scripts/check-pack.js and scan its extracted files before distribution. Use the GitHub vulnerability alerts API when the dependency check cannot access alert settings.
+Run the commands in CONTRIBUTING.md and the ShipCheck audit, manifest, security-docs, ci and deps gates. The scoped package distributes the single root archive. Private workspaces are skipped by the automatic npm publish-surface discovery. Check the actual archive with scripts/check-pack.js and scan its extracted files before distribution. Use the GitHub vulnerability alerts API when the dependency check cannot access alert settings.

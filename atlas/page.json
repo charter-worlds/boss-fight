@@ -91,16 +91,52 @@
     }
   ],
   "changes": {
-    "first": true
+    "fileCounts": {
+      "added": 5,
+      "assigned": 0,
+      "changed": 25,
+      "moved": 0,
+      "parts": 5,
+      "removed": 0,
+      "unassigned": 0
+    },
+    "items": [
+      {
+        "kind": "door",
+        "sentence": "Handbook and coverage now also runs site/scripts/check-landing.mjs.",
+        "subjects": [
+          ".github/workflows/pages.yml",
+          "site/scripts/check-landing.mjs"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "site/src/content/docs/handbook/quay.md is now read by scripts/check-pack.js.",
+        "subjects": [
+          "site/src/content/docs/handbook/quay.md",
+          "scripts/check-pack.js"
+        ]
+      },
+      {
+        "kind": "counts",
+        "sentence": "5 files added and 25 changed content, across 5 parts.",
+        "subjects": []
+      }
+    ],
+    "since": {
+      "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e",
+      "generatedAt": "2027-01-01T11:27:40.030Z"
+    },
+    "unchanged": false
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e",
+  "commit": "e8f464f6145c6457c2918a9870b25d33b9b64096",
   "defaultBranch": "main",
-  "derived": "12 parts, mostly JavaScript (18 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes to npm. It deploys a site to GitHub Pages. People run boss-fight. People import @charter-worlds/boss-fight.",
+  "derived": "12 parts, mostly JavaScript (19 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run boss-fight.",
   "doors": [
     {
       "checks": [],
@@ -123,7 +159,7 @@
         {
           "boundary": "site",
           "depth": 0,
-          "files": 10
+          "files": 11
         },
         {
           "boundary": "test",
@@ -163,6 +199,7 @@
       ],
       "runs": [
         "scripts/build.js",
+        "site/scripts/check-landing.mjs",
         "site/scripts/check.mjs",
         "site/scripts/copy.mjs",
         "site/scripts/measure.mjs",
@@ -170,8 +207,8 @@
         "site/src/",
         "test/"
       ],
-      "runsCount": 7,
-      "runsMore": 8,
+      "runsCount": 8,
+      "runsMore": 9,
       "sends": [
         "deploys the site on a push to main or by hand"
       ],
@@ -236,7 +273,9 @@
       ],
       "runsCount": 3,
       "runsMore": 0,
-      "sends": [],
+      "sends": [
+        "uploads coverage to Codecov"
+      ],
       "stages": [],
       "triggers": [
         "on a pull request",
@@ -307,7 +346,7 @@
       "runsCount": 0,
       "runsMore": 0,
       "sends": [
-        "publishes to npm"
+        "publishes a package to npm, chosen at run time"
       ],
       "stages": [],
       "triggers": [
@@ -358,7 +397,8 @@
       "runsMore": 0,
       "sends": [],
       "stages": [],
-      "triggers": []
+      "triggers": [],
+      "unpublished": true
     },
     {
       "checks": [],
@@ -469,15 +509,16 @@
   ],
   "engine": "1.29.0",
   "generated": [],
-  "generatedAt": "2027-01-01T11:27:40.030Z",
+  "generatedAt": "2027-01-01T14:11:10.713Z",
   "limits": [
     "1 import could not be resolved: `scripts/check-pack.js` imports a path built at run time.",
     "1 read uses a path built at run time and is not named here.",
     "3 writes go to places this repository does not track, so they are not listed as generated.",
     "4 reads go to a temporary directory, not to this repository.",
+    "3 reads go to the directory the command is run in (site/), not to this repository.",
     "1 write goes to a path its caller passes, not to this repository.",
     "5 commands are built at run time and not followed.",
-    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions."
+    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],
   "mainDoor": ".github/workflows/pages.yml",
   "partLabels": {

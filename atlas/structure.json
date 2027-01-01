@@ -9,15 +9,15 @@
       "externals": 0,
       "files": [
         {
-          "hash": "8396c76672c0be32325a04c3dd9a0876a904124ec421b05d644781800b29679f",
+          "hash": "ccb9547d30ee7f017ab2064e99b7e9dc26ce6b327b0eb1a5fb2f4147239c6d45",
           "path": ".github/workflows/ci.yml"
         },
         {
-          "hash": "3ae608ea6e3a09a9e6fedada89d928b441a2a725c7733039cb316d4c95078c62",
+          "hash": "b2c94f7ef86a7eb04a162f3ede1fdc3fdda88c89d5022f5eac89c651e33fcccc",
           "path": ".github/workflows/pages.yml"
         },
         {
-          "hash": "f9259bc6de834201c9301d94fe852450812d2d61179db604505538a63b0fa5e5",
+          "hash": "aa432aecc2b7a5ed7011696bfc728c05bacee8a6087cfbf16a42b0c982802214",
           "path": ".github/workflows/release.yml"
         }
       ],
@@ -301,7 +301,7 @@
           "path": ".gitignore"
         },
         {
-          "hash": "e0e4abdba1da547272ca5c202742562a588c51bc35dad1cf25c2c0d09863a76a",
+          "hash": "2366c53a364a9bff49ea05f1975ab41bfe6e98ae1125359e164046b56f952104",
           "path": "CHANGELOG.md"
         },
         {
@@ -309,7 +309,7 @@
           "path": "CONTRIBUTING.md"
         },
         {
-          "hash": "291f91a9e443f59ac263a8b8dc996eb88c55a4eec1f4bb9a849d44dc8b3ff31d",
+          "hash": "f7b63dcd5fc53b0021077dc521825f29231373be62edd9ede156eb20febb7d43",
           "path": "HANDBOOK.md"
         },
         {
@@ -317,39 +317,39 @@
           "path": "LICENSE"
         },
         {
-          "hash": "ef9be4d323aa1e120f7cc3c940a707567dc2ce09ee15e8242f108596e73b911e",
+          "hash": "51cbee7bfcea40eeb0f92b0b14c1ed186bc262fc8e7ab9a7d71cf514b793197e",
           "path": "README.es.md"
         },
         {
-          "hash": "7626bf48500851418c38857ac44fabc2cf161984f8a5ec61dd932ce5ba131ac8",
+          "hash": "45769302f4750a06e3edd18f287eb632015e25a87819ceeac64008a2f427a2da",
           "path": "README.fr.md"
         },
         {
-          "hash": "e226a234cdf8211855bfe52549d7518354a6187c93b593ea33f821375a96aa2d",
+          "hash": "f1c1c7c4821fd615877ec2eb11e35abb75a934de8fdefeaad54d58341319a8fe",
           "path": "README.hi.md"
         },
         {
-          "hash": "0bf8d1614e551252548ee7026614b420fdc44edb4f1acec671af692df4f2e6bf",
+          "hash": "8798697006d29da57a53d53a954083455477cd9a8146422295b2361cfd0678bc",
           "path": "README.it.md"
         },
         {
-          "hash": "8f9b8dd7c10fb74dc09babd875bcc2b31cfa4ff7d7206141ca6fdaa0fae3957d",
+          "hash": "b9ccc64740d25fa6189852e3f072dd1650f540ceaf2ba58c4ad1c00f9eb24392",
           "path": "README.ja.md"
         },
         {
-          "hash": "72f8604b2125867daa45cd7d2d91a61f0464a9c4b44ac6b86fc4cd0ac9bd8d31",
+          "hash": "bd2c0586da58948ec419bf32c1c358078e694a309431b1aa05244ed7bc41d4cf",
           "path": "README.md"
         },
         {
-          "hash": "8d2d0d653d1dc09a24671687902610fa484e93570d9fd23b942dcef04c0d1fdb",
+          "hash": "e959652b8f0e5bc716165ba4c3e97f11e779867c7fc4305c45e7382492896ad7",
           "path": "README.pt-BR.md"
         },
         {
-          "hash": "efd1fec9ed71ffc87668ea2ba79e770fb12b78d21fe4181dc602efb6cda873aa",
+          "hash": "84c50e350e67b67148b04c6d906523ff8ad731a9d83974c226af44e02186096f",
           "path": "README.zh.md"
         },
         {
-          "hash": "d539cbdf931df5acfefc88b476177c8f0832a7913f5f39e98a22df3c5a4772ec",
+          "hash": "e518d517ab9d07d38b19ad5ddb6142697978c71f04cce31bf518f23d725c8e25",
           "path": "SCORECARD.md"
         },
         {
@@ -357,15 +357,19 @@
           "path": "SECURITY.md"
         },
         {
-          "hash": "c808b371860fb0b6be01b33f69d3b802e2e0efb9ce544b3b41c91d3ccc35373b",
+          "hash": "7ab6fef6d598beb5766cd53f240afc4956b64ee9053db8b2da81dea62440f791",
           "path": "SHIP_GATE.md"
         },
         {
-          "hash": "5dc8c51936c98e3e5ea1515750e7f16683321735a78f03a82d23bd1be69cb57a",
+          "hash": "91a2f490382bc505acc6e46e28b9ba924f677d0fc412604596d3c269029ac13a",
+          "path": "codecov.yml"
+        },
+        {
+          "hash": "eeedcb5b5ca4e169dbcf21cfb958fc3ca694081fc8489993f57bdb72e0e305ec",
           "path": "package-lock.json"
         },
         {
-          "hash": "42447473c9d8392e74ec877d3dffc9925adff254b100c28e1275408cea2f7b1e",
+          "hash": "04d69f1ebddb678468c7605965df2ad3a4686e71fe727f9c21bc505678e210da",
           "path": "package.json"
         }
       ],
@@ -423,7 +427,7 @@
         {
           "entry": "call",
           "entryRule": 1,
-          "hash": "176ffaf99229b56e2fb5b1ca77a199c6de02b7979ece214e70dc4fa0e092f5b6",
+          "hash": "d1a85fe62d0c90c6f6bfedb78a7ee5f51e794bf0643c67186c62006c3dda9a6a",
           "path": "scripts/check-pack.js",
           "sequences": []
         }
@@ -497,7 +501,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "d2516589112f57e2f8b72d3d00782fbee3124f8ae9d54d8c1812d488d1f111fb",
+          "hash": "2143847b2092af56761af0558ba9560862f539a1a393057d37cc262ba2c27df6",
           "importNames": [
             {
               "form": "import",
@@ -565,6 +569,38 @@
           "path": "site/public/favicon.svg"
         },
         {
+          "hash": "abb17124a53d5c4004e2a729ce2ea6b27193cc1aad20904d62edf2fa437fe526",
+          "path": "site/public/quay.mp4"
+        },
+        {
+          "hash": "621aaeb4fc112d40ed1abc817b2de4c1a1a441412daed75b1ffc9cd617543397",
+          "path": "site/public/quay.webp"
+        },
+        {
+          "hash": "db51350880e69376b11ac180ae806c93e2406aeb4c0c015033e508d8aed1e5a8",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 7,
+              "names": [
+                {
+                  "name": "chromium"
+                }
+              ],
+              "purl": "pkg:npm/playwright-core",
+              "specifier": "playwright-core",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/playwright-core"
+            }
+          ],
+          "path": "site/scripts/check-landing.mjs"
+        },
+        {
           "hash": "c29790069c825fa597928587cb3d8b229337b272984e7aa4f0e369435f5777c1",
           "importNames": [
             {
@@ -600,7 +636,7 @@
           "path": "site/scripts/measure.mjs"
         },
         {
-          "hash": "c99fcb2deb18aefc10f5dea9998860b9647d00f8664789de57856de4b98a22b7",
+          "hash": "e5673ef1d8d021976bb6fef9db76e35a6e7ff7602c8febdc7427d93fbfa7c3f0",
           "importNames": [
             {
               "form": "import",
@@ -701,7 +737,7 @@
           "path": "site/src/content.config.ts"
         },
         {
-          "hash": "77ef7a9353879d002c89bc22ae5208e00bc95531203ef10e2aa29d148f848baf",
+          "hash": "625466b3d65a013f77c3638e3cf061eacd1ba1b85d5d5d476909efacfb914cf2",
           "path": "site/src/content/docs/handbook/author.md"
         },
         {
@@ -713,15 +749,19 @@
           "path": "site/src/content/docs/handbook/ground.md"
         },
         {
-          "hash": "c88e163f3f2b729c84e9c0c3a1554d48db6165e70f4982feda6daf13f1bcda46",
+          "hash": "a6b17a95bc0e26b1f9dd0606126c5170454a89fb1e47a275bb5d241642c7d778",
           "path": "site/src/content/docs/handbook/index.md"
+        },
+        {
+          "hash": "943af46109088fb984e3da40716dbc9aefd65ef756c3091c034a0b3033879842",
+          "path": "site/src/content/docs/handbook/quay.md"
         },
         {
           "hash": "e25a1ef0885e41f0d02427b15377cd1577a52bfdb7f1f8c21e573984545ff194",
           "path": "site/src/content/docs/handbook/ship.md"
         },
         {
-          "hash": "f0c2de3a6f9c01d8a376c21418f8b75460ce78a9f64ac0157eb9a34a301e30cb",
+          "hash": "e10a78f53d80c35ce93169892c49abd10f6bcc276a984b3844e2f631c37558d0",
           "importNames": [
             {
               "form": "import",
@@ -738,11 +778,13 @@
           ],
           "importOrder": [
             "site/src/styles/global.css",
-            "site/src/site-config.ts"
+            "site/src/site-config.ts",
+            "src/index.js"
           ],
           "importsFiles": [
             "site/src/site-config.ts",
-            "site/src/styles/global.css"
+            "site/src/styles/global.css",
+            "src/index.js"
           ],
           "packages": [
             {
@@ -753,7 +795,7 @@
           "path": "site/src/pages/index.astro"
         },
         {
-          "hash": "e5f37d3cdbe01db5e8ab15a335746fe8e1b16383c65a83b033092006109792bc",
+          "hash": "2497ec0e69b51c17625dd7316b6c332752831dca9880406ce36647fd333f5afb",
           "importNames": [
             {
               "form": "import",
@@ -803,8 +845,16 @@
             "caller"
           ],
           "writes": 1
+        },
+        {
+          "reads": 3,
+          "where": [
+            "cwd:site/"
+          ],
+          "writes": 0
         }
       ],
+      "outsideReads": 3,
       "outsideWrites": 1,
       "role": "site",
       "testedBy": 0,
@@ -1020,7 +1070,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "fb856741a99f1c62d2cde56910a915099c11c1ea68d4e36d6c5c70856445be64",
+          "hash": "72bb4e34dd89bfee5a9d70649e39ef41b8e6d4c59821c3a64fd356826b51c81b",
           "path": "test/cli.test.js",
           "spawns": [
             "src/cli.js"
@@ -1101,6 +1151,33 @@
             "node"
           ],
           "step": "5"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "6"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npx"
+          ],
+          "step": "Audit release checklist"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "echo",
+            "openssl",
+            "shopt",
+            "test"
+          ],
+          "step": "Record the reviewed npm archive"
         }
       ],
       "elsewhere": [],
@@ -1147,13 +1224,30 @@
               "version": "${{ matrix.node }}"
             }
           ]
+        },
+        {
+          "basis": "declared",
+          "name": "coverage",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
         }
       ],
       "landings": [],
       "mentions": [],
       "name": "CI",
       "permissions": [
-        "contents:read"
+        "contents:read",
+        "id-token:write"
       ],
       "pushes": false,
       "reach": [
@@ -1252,6 +1346,16 @@
             "npm run verify",
             "npm test"
           ]
+        },
+        {
+          "coverage": true,
+          "files": 4,
+          "job": "verify",
+          "runner": "node --test",
+          "step": "6",
+          "through": [
+            "npm run coverage"
+          ]
         }
       ],
       "triggers": [
@@ -1267,7 +1371,10 @@
       ],
       "uses": [
         "actions/checkout",
-        "actions/setup-node"
+        "actions/download-artifact",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "codecov/codecov-action"
       ],
       "usesWorkflowToken": false
     },
@@ -1337,6 +1444,14 @@
             "node"
           ],
           "step": "Play four positions in offline Chrome and verify the handbook"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "node"
+          ],
+          "step": "Exercise the film, the shelter comparison and handbook search"
         }
       ],
       "elsewhere": [],
@@ -1432,7 +1547,7 @@
         {
           "boundary": "site",
           "depth": 0,
-          "files": 10
+          "files": 11
         },
         {
           "boundary": "test",
@@ -1510,6 +1625,11 @@
         },
         {
           "job": "build",
+          "path": "site/scripts/check-landing.mjs",
+          "runKind": "executes"
+        },
+        {
+          "job": "build",
           "path": "site/scripts/check.mjs",
           "runKind": "executes"
         },
@@ -1539,7 +1659,7 @@
           "runKind": "executes"
         }
       ],
-      "runsCount": 7,
+      "runsCount": 8,
       "secrets": [],
       "sends": {
         "deploysPages": false,
@@ -1639,16 +1759,20 @@
           "dir": "",
           "job": "verify",
           "programs": [
-            "sha256sum"
+            "openssl",
+            "sha256sum",
+            "test"
           ],
-          "step": "7"
+          "step": "Compare the release bytes with reviewed main"
         },
         {
           "dir": "",
           "job": "publish",
           "programs": [
             "npm",
-            "sha256sum"
+            "openssl",
+            "sha256sum",
+            "test"
           ],
           "step": "Publish the archive tested offline"
         }
@@ -1832,8 +1956,7 @@
         "opensPullRequests": false,
         "packages": [
           {
-            "dir": "",
-            "name": "@charter-worlds/boss-fight",
+            "chosenBy": "run",
             "registry": "npm"
           }
         ],
@@ -1945,6 +2068,7 @@
       },
       "stages": [],
       "triggers": [],
+      "unpublished": true,
       "uses": [],
       "usesWorkflowToken": false
     },
@@ -2092,8 +2216,8 @@
   ],
   "engine": "1.29.0",
   "generatedFrom": {
-    "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e",
-    "tracked": 66
+    "commit": "e8f464f6145c6457c2918a9870b25d33b9b64096",
+    "tracked": 71
   },
   "landings": [
     {
@@ -2110,17 +2234,6 @@
           "confidence": "ast"
         }
       ]
-    },
-    {
-      "readers": [
-        {
-          "by": "scripts/check-pack.js",
-          "call": "literal",
-          "confidence": "ast"
-        }
-      ],
-      "target": "docs/mark.png",
-      "writers": []
     },
     {
       "readers": [
@@ -2299,6 +2412,17 @@
     {
       "readers": [
         {
+          "by": "scripts/check-pack.js",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site/src/content/docs/handbook/quay.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "package-lock.json",
           "call": "literal",
           "confidence": "text"
@@ -2336,7 +2460,7 @@
       "path": "package.json",
       "role": "root",
       "roleFrom": "the root manifest",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "@charter-worlds/boss-fight-bench",
@@ -2453,19 +2577,7 @@
     }
   ],
   "packageFacts": 1,
-  "packagesPublished": [
-    {
-      "doors": [
-        "Publish Boss Fight to npm"
-      ],
-      "how": "named by the publish",
-      "manifest": "package.json",
-      "name": "@charter-worlds/boss-fight",
-      "purl": "pkg:npm/%40charter-worlds/boss-fight",
-      "repository": "https://github.com/charter-worlds/boss-fight",
-      "version": "1.0.0"
-    }
-  ],
+  "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
   "testFiles": 4,

@@ -12,6 +12,21 @@ import { wrapAccessibleTablesHtml } from '@mcptoolshop/site-theme/accessible-tab
 
 const rawHtml = await Astro.slots.render('default');
 const html = wrapAccessibleTablesHtml(rawHtml);
+const home = Astro.url.pathname.replace(/\/$/, '') === '/boss-fight/handbook';
 ---
 
-<DefaultMarkdownContent {...Astro.props}><Fragment set:html={html} /></DefaultMarkdownContent>
+<DefaultMarkdownContent {...Astro.props}>
+  {home && <a class="quay-preview" href="/boss-fight/#quay">
+    <img src="/boss-fight/quay.webp" width="1280" height="800" alt="The Iron Guard steps beside the Emerald Drake as it breathes fire down the quay."/>
+    <span>Watch The Quay <small>Godot · 6 turns · 00:30</small></span>
+  </a>}
+  <Fragment set:html={html} />
+</DefaultMarkdownContent>
+
+<style>
+  .quay-preview{display:block; background:#102028; color:#ffe2ac; text-decoration:none; margin:0 0 1.5rem}
+  .quay-preview img{display:block; width:100%; height:auto; margin:0}
+  .quay-preview span{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem 1rem; align-items:baseline; padding:.7rem 1rem; margin:0}
+  .quay-preview small{color:#c0d6d8; margin:0}
+  .quay-preview:hover span{text-decoration:underline}
+</style>

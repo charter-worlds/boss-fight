@@ -1,6 +1,6 @@
 {
   "name": "@charter-worlds/boss-fight",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publishConfig": { "access": "public", "provenance": true },
   "description": "Play and test turn-based ground engagements and ship duels with deterministic replays.",
   "license": "MIT",
@@ -34,7 +34,14 @@
     "HANDBOOK.md",
     "site/src/content/docs/handbook",
     "docs",
-    "README*.md",
+    "README.md",
+    "README.ja.md",
+    "README.zh.md",
+    "README.es.md",
+    "README.fr.md",
+    "README.hi.md",
+    "README.it.md",
+    "README.pt-BR.md",
     "CHANGELOG.md",
     "SECURITY.md"
   ],

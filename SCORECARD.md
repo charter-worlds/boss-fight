@@ -9,4 +9,4 @@
 | Documentation | npm run build --prefix site | Landing page, handbook, playable lab and Pagefind |
 | Release hygiene | npx @mcptoolshop/shipcheck audit | Hard gates A–D |
 
-The initial release has no runtime dependencies outside the four local workspaces. GitHub distributes the archive. See [the checklist](SHIP_GATE.md) for gate applicability.
+The initial release has no runtime dependencies outside the four local workspaces. The npm archive includes the four workspaces. See [the checklist](SHIP_GATE.md) for gate applicability.

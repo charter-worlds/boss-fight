@@ -24,3 +24,53 @@ jobs:
       - run: npm audit --audit-level=high
       - run: npm run verify
       - run: node scripts/check-pack.js
+      - run: npm run coverage
+        if: matrix.os == 'ubuntu-latest' && matrix.node == 24
+      - name: Audit release checklist
+        if: matrix.os == 'ubuntu-latest' && matrix.node == 24
+        run: npx --yes @mcptoolshop/shipcheck@1.0.13 audit
+      - name: Record the reviewed npm archive
+        if: matrix.os == 'ubuntu-latest' && matrix.node == 24
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          archives=(charter-worlds-boss-fight-*.tgz)
+          test "${#archives[@]}" -eq 1
+          echo "sha512-$(openssl dgst -sha512 -binary "${archives[0]}" | openssl base64 -A)"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: matrix.os == 'ubuntu-latest' && matrix.node == 24 && github.event.repository.private == false && ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name == 'push' && github.ref == 'refs/heads/main'))
+        with:
+          name: verified-package
+          path: charter-worlds-boss-fight-*.tgz
+          retention-days: 2
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: matrix.os == 'ubuntu-latest' && matrix.node == 24 && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+        with:
+          name: coverage
+          path: coverage.lcov
+          retention-days: 1
+          if-no-files-found: error
+
+  coverage:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: coverage
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32
+        with:
+          use_oidc: true
+          files: ./coverage.lcov
+          disable_search: true
+          fail_ci_if_error: true

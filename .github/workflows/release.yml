@@ -6,6 +6,10 @@ on:
         description: Package version without the v prefix
         required: true
         type: string
+      integrity:
+        description: Exact sha512- integrity of the reviewed main archive
+        required: true
+        type: string
       confirm:
         description: Publish the verified archive from this tag
         type: boolean
@@ -44,14 +48,22 @@ jobs:
       - run: npm audit --audit-level=high
       - run: npm run verify
       - run: node scripts/check-pack.js
-      - run: sha256sum ./charter-worlds-boss-fight-*.tgz > SHA256SUMS
+      - name: Compare the release bytes with reviewed main
+        env:
+          REVIEWED: ${{ inputs.integrity }}
+          TARBALL: charter-worlds-boss-fight-${{ inputs.version }}.tgz
+        run: |
+          set -euo pipefail
+          test -f "./${TARBALL}"
+          test "$REVIEWED" = "sha512-$(openssl dgst -sha512 -binary "./${TARBALL}" | openssl base64 -A)"
+          sha256sum "./${TARBALL}" > SHA256SUMS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: verified-boss-fight
           retention-days: 1
           if-no-files-found: error
           path: |
-            charter-worlds-boss-fight-*.tgz
+            charter-worlds-boss-fight-${{ inputs.version }}.tgz
             SHA256SUMS
   publish:
     needs: verify
@@ -70,8 +82,10 @@ jobs:
           name: verified-boss-fight
       - name: Publish the archive tested offline
         env:
-          VERSION: ${{ inputs.version }}
+          REVIEWED: ${{ inputs.integrity }}
+          TARBALL: charter-worlds-boss-fight-${{ inputs.version }}.tgz
         run: |
           set -euo pipefail
           sha256sum -c SHA256SUMS
-          npm publish "./charter-worlds-boss-fight-${VERSION}.tgz" --access public --provenance --ignore-scripts
+          test "$REVIEWED" = "sha512-$(openssl dgst -sha512 -binary "./${TARBALL}" | openssl base64 -A)"
+          npm publish "./${TARBALL}" --access public --provenance --ignore-scripts

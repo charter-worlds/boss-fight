@@ -1,28 +1,30 @@
 # boss-fight: how it works
 
-Mapped at 2027-01-01 from commit a96c93a by Atlas 1.29.0.
+Mapped at 2027-01-01 from commit e8f464f by Atlas 1.29.0.
 
 ## What this is
 
 Boss Fight lets designers play and replay turn-based encounters and compare how a change to the starting position affects the outcome. Publishing requires a manual run on a matching version tag. (written by a person)
 
-12 parts, mostly JavaScript (18 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes to npm. It deploys a site to GitHub Pages. People run boss-fight. People import @charter-worlds/boss-fight.
+12 parts, mostly JavaScript (19 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run boss-fight.
 
-## What changed since the last map
+## What changed since 2027-01-01 (a96c93a)
 
-This is the first map.
+- Handbook and coverage now also runs site/scripts/check-landing.mjs.
+- site/src/content/docs/handbook/quay.md is now read by scripts/check-pack.js.
+- 5 files added and 25 changed content, across 5 parts.
 
 ## What comes in
 
-1. **Handbook and coverage.** On a pull request; on a push to main; or by hand. Runs scripts/build.js, site/scripts/check.mjs, site/scripts/copy.mjs and 8 more.
+1. **Handbook and coverage.** On a pull request; on a push to main; or by hand. Runs scripts/build.js, site/scripts/check-landing.mjs, site/scripts/check.mjs and 9 more.
 2. **CI.** On a pull request; on a push to main. Runs scripts/check-pack.js, src/cli.js and test/.
 3. **Publish Boss Fight to npm.** By hand. On a tag push, it runs scripts/check-pack.js, src/cli.js and test/.
-4. **@charter-worlds/boss-fight** (the package people import). Loads src/index.js.
+4. **@charter-worlds/boss-fight** (the package's entry, not published from here). Loads src/index.js.
 5. **boss-fight** (a command people run). Runs src/cli.js.
 
 ## What happens through Handbook and coverage
 
-1. The workflow runs scripts/build.js in scripts, 6 files in the site, and test/ in test.
+1. The workflow runs scripts/build.js in scripts, 7 files in the site, and test/ in test.
 2. That reaches lab (1 file) and src (1 file).
 3. That reaches bench (1 file), core (1 file), ground (1 file) and ship (1 file).
 4. It writes to dist/ and site/dist/, which are not tracked.
@@ -35,11 +37,11 @@ Handbook and coverage writes only to dist/ and site/dist/, which are not tracked
 
 ## The other doors
 
-**CI** runs scripts/check-pack.js, src/cli.js and test/, and reaches bench, core, ground and ship.
+**CI** runs scripts/check-pack.js, src/cli.js and test/, reaches bench, core, ground and ship, and uploads coverage to Codecov.
 
-**Publish Boss Fight to npm** runs scripts/check-pack.js, src/cli.js and test/ on a tag push, reaches bench, core, ground and ship, and publishes to npm.
+**Publish Boss Fight to npm** runs scripts/check-pack.js, src/cli.js and test/ on a tag push, reaches bench, core, ground and ship, and publishes a package to npm, chosen at run time.
 
-**@charter-worlds/boss-fight** (the package people import) loads src/index.js and reaches bench, core, ground and ship.
+**@charter-worlds/boss-fight** (the package's entry, not published from here) loads src/index.js and reaches bench, core, ground and ship.
 
 **boss-fight** (a command people run) runs src/cli.js and reaches bench, core, ground and ship.
 
@@ -93,8 +95,9 @@ Read those in order to follow one pull request end to end.
 - 1 read uses a path built at run time and is not named here.
 - 3 writes go to places this repository does not track, so they are not listed as generated.
 - 4 reads go to a temporary directory, not to this repository.
+- 3 reads go to the directory the command is run in (site/), not to this repository.
 - 1 write goes to a path its caller passes, not to this repository.
 - 5 commands are built at run time and not followed.
-- Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions.
+- Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions.
 
 Regenerate with `npx --yes @dogfood-lab/atlas map`.
