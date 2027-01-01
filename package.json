@@ -1,7 +1,7 @@
 {
-  "name": "boss-fight",
+  "name": "@charter-worlds/boss-fight",
   "version": "1.0.0",
-  "private": true,
+  "publishConfig": { "access": "public", "provenance": true },
   "description": "Play and test turn-based ground engagements and ship duels with deterministic replays.",
   "license": "MIT",
   "author": "mcp-tool-shop",

@@ -1,0 +1,50 @@
+summary: "Boss Fight lets designers play and replay turn-based encounters and compare how a change to the starting position affects the outcome. Publishing requires a manual run on a matching version tag."
+boundaries:
+  - name: .github
+    globs:
+      - .github/**
+    role: config
+  - name: bench
+    globs:
+      - packages/bench/**
+    role: code
+  - name: core
+    globs:
+      - packages/core/**
+    role: code
+  - name: docs
+    globs:
+      - docs/**
+    role: data
+  - name: ground
+    globs:
+      - packages/ground/**
+    role: code
+  - name: lab
+    globs:
+      - lab/**
+    role: code
+  - name: root
+    globs:
+      - "*"
+    role: config
+  - name: scripts
+    globs:
+      - scripts/**
+    role: code
+  - name: ship
+    globs:
+      - packages/ship/**
+    role: code
+  - name: site
+    globs:
+      - site/**
+    role: site
+  - name: src
+    globs:
+      - src/**
+    role: code
+  - name: test
+    globs:
+      - test/**
+    role: test

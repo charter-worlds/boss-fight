@@ -1,0 +1,539 @@
+{
+  "authored": [
+    ".github/",
+    "docs/",
+    "root",
+    "site/"
+  ],
+  "breaks": [
+    {
+      "doors": 5,
+      "importedBy": [
+        "bench",
+        "ground",
+        "ship",
+        "src"
+      ],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "core",
+      "partLabel": "core"
+    },
+    {
+      "doors": 5,
+      "importedBy": [
+        "lab",
+        "scripts",
+        "site"
+      ],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "src",
+      "partLabel": "src"
+    },
+    {
+      "doors": 5,
+      "importedBy": [
+        "src"
+      ],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "bench",
+      "partLabel": "bench"
+    },
+    {
+      "doors": 5,
+      "importedBy": [
+        "src"
+      ],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "ground",
+      "partLabel": "ground"
+    },
+    {
+      "doors": 5,
+      "importedBy": [
+        "src"
+      ],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "ship",
+      "partLabel": "ship"
+    },
+    {
+      "doors": 1,
+      "importedBy": [
+        "scripts"
+      ],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "lab",
+      "partLabel": "lab"
+    },
+    {
+      "doors": 3,
+      "importedBy": [],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "scripts",
+      "partLabel": "scripts"
+    },
+    {
+      "doors": 3,
+      "importedBy": [],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "test",
+      "partLabel": "test"
+    }
+  ],
+  "changes": {
+    "first": true
+  },
+  "changesTogether": [],
+  "changesTogetherNote": [
+    "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
+  ],
+  "changesTogetherWithTests": 0,
+  "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e",
+  "defaultBranch": "main",
+  "derived": "12 parts, mostly JavaScript (18 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes to npm. It deploys a site to GitHub Pages. People run boss-fight. People import @charter-worlds/boss-fight.",
+  "doors": [
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/pages.yml",
+      "id": ".github/workflows/pages.yml",
+      "landings": [],
+      "name": "Handbook and coverage",
+      "programs": [
+        "git"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 10
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "lab",
+          "depth": 1,
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 1,
+          "files": 1
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "files": 1
+        }
+      ],
+      "runs": [
+        "scripts/build.js",
+        "site/scripts/check.mjs",
+        "site/scripts/copy.mjs",
+        "site/scripts/measure.mjs",
+        "site/astro.config.mjs",
+        "site/src/",
+        "test/"
+      ],
+      "runsCount": 7,
+      "runsMore": 8,
+      "sends": [
+        "deploys the site on a push to main or by hand"
+      ],
+      "stages": [],
+      "triggers": [
+        "on a pull request",
+        "on a push to main",
+        "or by hand"
+      ],
+      "untracked": "dist/ and site/dist/, which are not tracked"
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/ci.yml",
+      "id": ".github/workflows/ci.yml",
+      "landings": [],
+      "name": "CI",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "files": 1
+        }
+      ],
+      "runs": [
+        "scripts/check-pack.js",
+        "src/cli.js",
+        "test/"
+      ],
+      "runsCount": 3,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": [
+        "on a pull request",
+        "on a push to main"
+      ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/release.yml",
+      "held": [
+        {
+          "checks": [],
+          "checksMore": 0,
+          "lead": "on a tag push",
+          "runs": [
+            "scripts/check-pack.js",
+            "src/cli.js",
+            "test/"
+          ],
+          "runsMore": 0,
+          "when": "on a tag push"
+        }
+      ],
+      "id": ".github/workflows/release.yml",
+      "landings": [],
+      "name": "Publish Boss Fight to npm",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "files": 1
+        }
+      ],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "publishes to npm"
+      ],
+      "stages": [],
+      "triggers": [
+        "by hand"
+      ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": "package.json",
+      "id": "package.json#@charter-worlds/boss-fight",
+      "kind": "package",
+      "landings": [],
+      "name": "@charter-worlds/boss-fight",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "bench",
+          "depth": 1,
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 1,
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 1,
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 1,
+          "files": 1
+        }
+      ],
+      "runs": [
+        "src/index.js"
+      ],
+      "runsCount": 1,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": []
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": "package.json",
+      "id": "package.json#boss-fight",
+      "kind": "command",
+      "landings": [],
+      "name": "boss-fight",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "files": 1
+        }
+      ],
+      "runs": [
+        "src/cli.js"
+      ],
+      "runsCount": 1,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": []
+    }
+  ],
+  "duplicates": [],
+  "duplicatesLead": null,
+  "duplicatesNote": [],
+  "edges": [
+    {
+      "from": "bench",
+      "fromTests": false,
+      "to": "core"
+    },
+    {
+      "from": "ground",
+      "fromTests": false,
+      "to": "core"
+    },
+    {
+      "from": "lab",
+      "fromTests": false,
+      "to": "src"
+    },
+    {
+      "from": "scripts",
+      "fromTests": false,
+      "to": "lab"
+    },
+    {
+      "from": "scripts",
+      "fromTests": false,
+      "to": "src"
+    },
+    {
+      "from": "ship",
+      "fromTests": false,
+      "to": "core"
+    },
+    {
+      "from": "src",
+      "fromTests": false,
+      "to": "bench"
+    },
+    {
+      "from": "src",
+      "fromTests": false,
+      "to": "core"
+    },
+    {
+      "from": "src",
+      "fromTests": false,
+      "to": "ground"
+    },
+    {
+      "from": "src",
+      "fromTests": false,
+      "to": "ship"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "src"
+    }
+  ],
+  "engine": "1.29.0",
+  "generated": [],
+  "generatedAt": "2027-01-01T11:27:40.030Z",
+  "limits": [
+    "1 import could not be resolved: `scripts/check-pack.js` imports a path built at run time.",
+    "1 read uses a path built at run time and is not named here.",
+    "3 writes go to places this repository does not track, so they are not listed as generated.",
+    "4 reads go to a temporary directory, not to this repository.",
+    "1 write goes to a path its caller passes, not to this repository.",
+    "5 commands are built at run time and not followed.",
+    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions."
+  ],
+  "mainDoor": ".github/workflows/pages.yml",
+  "partLabels": {
+    ".github": ".github",
+    "bench": "bench",
+    "core": "core",
+    "docs": "docs",
+    "ground": "ground",
+    "lab": "lab",
+    "root": "the repository root",
+    "scripts": "scripts",
+    "ship": "ship",
+    "site": "the site",
+    "src": "src",
+    "test": "test"
+  },
+  "parts": 12,
+  "readers": [],
+  "repo": "charter-worlds/boss-fight",
+  "sequences": [],
+  "startDoor": ".github/workflows/pages.yml",
+  "startHere": [
+    ".github/workflows/pages.yml",
+    "site/scripts/check.mjs",
+    "src/index.js",
+    "packages/core/index.js"
+  ],
+  "summary": "Boss Fight lets designers play and replay turn-based encounters and compare how a change to the starting position affects the outcome. Publishing requires a manual run on a matching version tag.",
+  "summaryFrom": "person",
+  "testFiles": 4,
+  "testedBy": {
+    "bench": 3,
+    "core": 3,
+    "ground": 3,
+    "lab": 0,
+    "scripts": 0,
+    "ship": 3,
+    "src": 4
+  },
+  "testedCodeParts": 7,
+  "unnamedWrites": 0,
+  "unread": [],
+  "unreadFiles": 0,
+  "unreadNote": [],
+  "untested": [
+    {
+      "part": "lab",
+      "partLabel": "lab",
+      "testedBy": 0
+    },
+    {
+      "part": "scripts",
+      "partLabel": "scripts",
+      "testedBy": 0
+    }
+  ],
+  "untestedNote": [],
+  "written": 0
+}

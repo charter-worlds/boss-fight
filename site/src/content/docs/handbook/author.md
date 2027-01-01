@@ -16,7 +16,7 @@ node src/cli.js replay < duel.json
 node src/cli.js analyze ground --config '{"shelter":1}'
 ```
 
-These examples use a POSIX shell. In PowerShell 7, pipe the output of play directly into replay or use `Get-Content -Raw duel.json | node src/cli.js replay`. For the packaged command, install the release archive in an empty folder with `npm install ./boss-fight-1.0.0.tgz` and use `npx --no-install boss-fight --help`.
+These examples use a POSIX shell. In PowerShell 7, pipe the output of play directly into replay or use `Get-Content -Raw duel.json | node src/cli.js replay`. For the packaged command, install the release archive in an empty folder with `npm install ./charter-worlds-boss-fight-1.0.0.tgz` and use `npx --no-install boss-fight --help`.
 
 ## A different captain
 

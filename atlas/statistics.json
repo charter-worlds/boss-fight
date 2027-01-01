@@ -1,0 +1,595 @@
+{
+  "authorship": {
+    "parts": [],
+    "places": []
+  },
+  "boundaries": [
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".github",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "bench",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "bench",
+          "ground",
+          "ship",
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "core",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "docs",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "ground",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "scripts"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "lab",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "root",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "scripts",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "src"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "ship",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "site",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "lab",
+          "scripts",
+          "site",
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "src",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": true,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "test",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    }
+  ],
+  "churn": {
+    "definition": "commits is how many commits in the window touch the file, including merges and commits dropped from coupling. lines is added plus deleted in those commits.",
+    "files": [
+      {
+        "commits": 1,
+        "lines": 2,
+        "path": ".gitattributes"
+      },
+      {
+        "commits": 1,
+        "lines": 26,
+        "path": ".github/workflows/ci.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 57,
+        "path": ".github/workflows/pages.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 12,
+        "path": ".gitignore"
+      },
+      {
+        "commits": 1,
+        "lines": 9,
+        "path": "CHANGELOG.md"
+      },
+      {
+        "commits": 1,
+        "lines": 13,
+        "path": "CONTRIBUTING.md"
+      },
+      {
+        "commits": 1,
+        "lines": 8,
+        "path": "HANDBOOK.md"
+      },
+      {
+        "commits": 1,
+        "lines": 21,
+        "path": "LICENSE"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.es.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.fr.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.hi.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.it.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.ja.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.pt-BR.md"
+      },
+      {
+        "commits": 1,
+        "lines": 47,
+        "path": "README.zh.md"
+      },
+      {
+        "commits": 1,
+        "lines": 12,
+        "path": "SCORECARD.md"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "SECURITY.md"
+      },
+      {
+        "commits": 1,
+        "lines": 70,
+        "path": "SHIP_GATE.md"
+      },
+      {
+        "commits": 1,
+        "lines": 17,
+        "path": "docs/design.md"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "docs/mark.svg"
+      },
+      {
+        "commits": 1,
+        "lines": 136,
+        "path": "lab/app.js"
+      },
+      {
+        "commits": 1,
+        "lines": 120,
+        "path": "lab/board.js"
+      },
+      {
+        "commits": 1,
+        "lines": 49,
+        "path": "lab/index.html"
+      },
+      {
+        "commits": 1,
+        "lines": 61,
+        "path": "lab/style.css"
+      },
+      {
+        "commits": 1,
+        "lines": 541,
+        "path": "package-lock.json"
+      },
+      {
+        "commits": 1,
+        "lines": 50,
+        "path": "package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 35,
+        "path": "packages/bench/index.js"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "packages/bench/package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 97,
+        "path": "packages/core/index.js"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "packages/core/package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 85,
+        "path": "packages/ground/index.js"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "packages/ground/package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 90,
+        "path": "packages/ship/index.js"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "packages/ship/package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 17,
+        "path": "scripts/build.js"
+      },
+      {
+        "commits": 1,
+        "lines": 24,
+        "path": "scripts/check-pack.js"
+      },
+      {
+        "commits": 1,
+        "lines": 36,
+        "path": "site/astro.config.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 6676,
+        "path": "site/package-lock.json"
+      },
+      {
+        "commits": 1,
+        "lines": 25,
+        "path": "site/package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "site/public/favicon.svg"
+      },
+      {
+        "commits": 1,
+        "lines": 78,
+        "path": "site/scripts/check.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": "site/scripts/copy.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 61,
+        "path": "site/scripts/measure.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 17,
+        "path": "site/src/components/MarkdownContent.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 32,
+        "path": "site/src/components/Search.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 7,
+        "path": "site/src/content.config.ts"
+      },
+      {
+        "commits": 1,
+        "lines": 44,
+        "path": "site/src/content/docs/handbook/author.md"
+      },
+      {
+        "commits": 1,
+        "lines": 30,
+        "path": "site/src/content/docs/handbook/evidence.md"
+      },
+      {
+        "commits": 1,
+        "lines": 36,
+        "path": "site/src/content/docs/handbook/ground.md"
+      },
+      {
+        "commits": 1,
+        "lines": 28,
+        "path": "site/src/content/docs/handbook/index.md"
+      },
+      {
+        "commits": 1,
+        "lines": 31,
+        "path": "site/src/content/docs/handbook/ship.md"
+      },
+      {
+        "commits": 1,
+        "lines": 42,
+        "path": "site/src/pages/index.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 23,
+        "path": "site/src/site-config.ts"
+      },
+      {
+        "commits": 1,
+        "lines": 8,
+        "path": "site/src/styles/global.css"
+      },
+      {
+        "commits": 1,
+        "lines": 101,
+        "path": "site/src/styles/starlight-custom.css"
+      },
+      {
+        "commits": 1,
+        "lines": 5,
+        "path": "site/tsconfig.json"
+      },
+      {
+        "commits": 1,
+        "lines": 64,
+        "path": "src/cli.js"
+      },
+      {
+        "commits": 1,
+        "lines": 11,
+        "path": "src/index.js"
+      },
+      {
+        "commits": 1,
+        "lines": 30,
+        "path": "test/cli.test.js"
+      },
+      {
+        "commits": 1,
+        "lines": 61,
+        "path": "test/core.test.js"
+      },
+      {
+        "commits": 1,
+        "lines": 29,
+        "path": "test/encounters.test.js"
+      },
+      {
+        "commits": 1,
+        "lines": 123,
+        "path": "test/rules.test.js"
+      }
+    ]
+  },
+  "confidence": {
+    "level": "low",
+    "reason": "fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions"
+  },
+  "generatedAt": "2027-01-01T11:27:40.030Z",
+  "generatedFrom": {
+    "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e"
+  },
+  "packageImports": {
+    "filesWithLeftOutImports": 0,
+    "importSitesNotPackageNames": 0,
+    "importSitesPackageInternal": 0,
+    "importSitesResolvedInRepository": 0,
+    "namesLeftOut": {},
+    "namesLeftOutOmitted": 0
+  },
+  "pairs": [],
+  "parameters": {
+    "appliedChangesetLimit": 16.75,
+    "changeset": 50,
+    "changesetFraction": 0.25,
+    "cohesionDrop": 0.2,
+    "couplingPopulation": "source",
+    "fallenShared": 3,
+    "floor": "fallen",
+    "floorHeld": false,
+    "floorTrigger": "both",
+    "headDate": "2026-12-30T06:10:48-05:00",
+    "inScopeFiles": 67,
+    "pinnedStart": null,
+    "priorFloor": null,
+    "qualifyingCommits": 0,
+    "qualifyingMinimum": 30,
+    "revisions": 5,
+    "shared": 10,
+    "sharedFloorUsed": 3,
+    "since": "2026-07-03T11:10:48.000Z",
+    "sourceExtensions": [
+      ".js",
+      ".mjs",
+      ".cjs",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".mts",
+      ".cts",
+      ".py",
+      ".rs",
+      ".gd"
+    ],
+    "sourceFileReach": 20,
+    "sourceFileRise": 25,
+    "sourceFilesReachingStrongFloor": 0,
+    "strength": 0.5,
+    "windowDays": 180
+  },
+  "strengthDefinition": "strength is the shared qualifying commits divided by either. either is the number of qualifying commits that touch either file."
+}

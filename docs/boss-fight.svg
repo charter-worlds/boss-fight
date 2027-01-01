@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960" role="img" aria-labelledby="title">
+<title id="title">Boss Fight. A lone swordsman faces a vermilion dragon.</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#733429"/><stop offset=".46" stop-color="#dc6940"/><stop offset=".81" stop-color="#ffd380"/><stop offset="1" stop-color="#ffe9ab"/>
+  </linearGradient>
+  <linearGradient id="hide" x2=".12" y2="1">
+    <stop stop-color="#ea7443"/><stop offset=".52" stop-color="#a83226"/><stop offset="1" stop-color="#531f24"/>
+  </linearGradient>
+  <clipPath id="horizon"><circle cx="480" cy="388" r="244"/></clipPath>
+</defs>
+<path fill="#0b1b20" d="M0 0h960v960H0z"/>
+<g fill="none" stroke="#925e35"><rect x="28.5" y="28.5" width="903" height="903"/><rect x="33.5" y="33.5" width="893" height="893"/></g>
+<g text-anchor="middle" font-family="Georgia,serif" font-weight="bold">
+  <text x="483" y="83" font-size="20" letter-spacing="7.3" fill="#ffb563">CHARTER WORLDS</text>
+  <text x="480" y="819" font-size="106" font-weight="normal" letter-spacing="-4.5" stroke="#ffedc9" stroke-width="1.5" fill="#ffedc9">Boss Fight</text>
+</g>
+<circle cx="480" cy="388" r="258" fill="none" stroke="#a06536" stroke-width="2.6"/>
+<g clip-path="url(#horizon)">
+  <path fill="url(#sky)" d="M228 140h504v500H228z"/>
+  <circle cx="446" cy="432" r="149" fill="#ffde8a"/>
+  <circle cx="446" cy="432" r="139" stroke="#f8b761" stroke-width="2" fill="none"/>
+  <path d="M207 404l90-32-14 16 118-12-164 40m-15 12 86-12-15 10 116-6-185 26" fill="#ffeab1"/>
+  <path d="M225 560l85-67 72 42 107-72 64 51 89-35 161 60v136H210z" fill="#c37043"/>
+  <path d="M183 567l95-54 72 48 84-46 45 26 35-8 80-50 146 48v138H200z" fill="#733c32"/>
+  <path d="M170 552l102-13 91 39 82-9 96-35 193 41v96H196z" fill="#183136"/>
+  <path d="M675 250q144 152 13 314l-70 48-74-86 13-127z" fill="#0b1b20"/>
+</g>
+<!-- Back-swept horns and the hooked upper jaw. -->
+<g stroke="#0b1b20" stroke-linejoin="miter">
+  <path d="M470 262Q542 224 564 163l-3 47 64-56-35 87 111-37-68 89 109-5-66 61 89 22-79 38 60 51-77 6 28 60-91-33-61-157z" fill="#70272a" stroke-width="10"/>
+  <path d="M488 259q45-18 71-73l-16 49m49-26 100-18-83 45m60 51 63-15-48 34m17 44 49-2-45 17" fill="#d85c35" stroke="none"/>
+  <path d="M408 293Q354 268 296 200q20 65 85 113" fill="#e7934f" stroke-width="9"/>
+  <path d="M370 305q85-97 211-70 149 25 142 176-3 83-90 167l-54-51 18-100-18-83-81-27-117 21z" fill="url(#hide)" stroke-width="10"/>
+  <path d="M573 319q111 53 67 164 27-26 32-69 4 38-10 72 47-61 40-111-5 117-73 199l-78-35 24-62-9-143z" fill="#451e23" stroke="none"/>
+  <path d="M432 265Q533 231 645 132q-17 93-137 155l-74 9z" fill="#f6af5a" stroke-width="10"/>
+  <path d="M495 263q76-30 135-105-27 75-109 115z" fill="#af4c2e" stroke="none"/>
+  <path d="M324 320l43-8 25-36 72-21 52 17 62-8-40 29 70 5-52 35 54 13-66 17-51-5-55 13-56 29-36 1-26-28-10-40 7 5z" fill="url(#hide)" stroke-width="10"/>
+  <path d="M317 345l20-11 55-8 30-36 59-12-73 6-31 34-41 5z" fill="#ffb75a" stroke="none"/>
+  <path d="M405 314l52-27 57 3-38 5-41 35-35-1zM332 357l18-12 7 14-17 8zM497 318l44-13-15 14-43 10z" fill="#0b1b20" stroke="none"/>
+  <path d="M414 318l43-16-19 16z" fill="#ffe785" stroke="none"/>
+  <path d="M454 302l-7 11" stroke-width="5"/>
+  <path d="M350 395l25 3 68-42 74-12 55 24-99 90-84-1 22-28 66-46-48 4-53 28z" fill="#0b1b20" stroke-width="7"/>
+  <path d="M399 437l56-22 49-46-19 43-31 27z" fill="#9e3224" stroke="none"/>
+  <path d="M352 390l28 1-12 35zm35-2 16-10-5 27zm23-13 17-8-6 21zm-19 64 17-23 2 21zm27-6 10-21 11 17z" fill="#ffe9aa" stroke-width="3"/>
+  <path d="M386 434l54-10 79-48 42-8-32 47-54 19-73 13z" fill="#b8452b" stroke-width="8"/>
+  <path d="M443 428l40-19-13 16-55 15z" fill="#ff9f53" stroke="none"/>
+  <path d="M524 408q54-29 74-39l-15 35 42-9-32 40 30-2-24 33 12 37-32 33 26 38-35 30-78-47 50-51-4-48-64 19 34-39-51 11z" fill="#0b1b20" stroke-width="6"/>
+  <path d="M521 422l55-33-13 24-20 10 10 27-9 14-11-26-37 20zM559 433l34-20-25 39 29-9-18 26 5 31-15 16-13-40 9-16zM574 536l56-38-39 49 14 19-8 9z" fill="#b8462d" stroke="none"/>
+</g>
+<!-- The fencer stands on the lip of the causeway. -->
+<path d="M262 585l61-22 84 1 34 11 47 9-20 23-75 19-90-28z" fill="#0b1b20"/>
+<path d="M287 580l36-18 68 1 64 16-88-5-38 8-6-10z" fill="#e59f54"/>
+<path d="M324 509Q266 515 193 480q30 36 72 47l-53 13q56 19 119-12z" fill="#ab3528" stroke="#0b1b20" stroke-width="6"/>
+<path d="M327 515q-33 17-88-7l36 22z" fill="#f2713f"/>
+<path d="M328 504l-7-20 5-17 22-13 16 7 5 28-12 11 16 10 20-3 13 9-8 18-35 5 6 19 27 19-31 1-17-26-23 21-42 4 20-21 9-21-5-19z" fill="#10242a" stroke="#0b1b20" stroke-width="5"/>
+<path d="M325 477l22-18 14 5 2 8-15 5-6 16-11 5zm-13 42 7-11 25-5 10 12-24-1-12 16zm41 14 15-7 24-3-6 6-16 3-7 7z" fill="#609093"/>
+<path d="M339 465l10-8 14 6 2 9-10-5zm10 14 22-5-4 6-18 5zm-19 25 15-4 11 8-13-1-10 4z" fill="#ffefb5"/>
+<path d="M383 543l32-32" stroke="#0b1b20" stroke-width="13"/>
+<path d="M404 509l62-47-46 64-16 1z" fill="#fff1bd" stroke="#0b1b20" stroke-width="5"/>
+<path d="M416 517l45-50-40 54z" fill="#78aba7"/>
+<path d="M393 499l39 41" stroke="#0b1b20" stroke-width="11"/>
+<path d="M395 501l35 37" stroke="#e9a347" stroke-width="5"/>
+<path d="M477 457l8 17 21 4-21 5-8 20-5-20-18-5 18-4z" fill="#fff4c7" transform="translate(-11 -16)"/>
+</svg>

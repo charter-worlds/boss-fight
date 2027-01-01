@@ -1,0 +1,2479 @@
+{
+  "boundaries": [
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "8396c76672c0be32325a04c3dd9a0876a904124ec421b05d644781800b29679f",
+          "path": ".github/workflows/ci.yml"
+        },
+        {
+          "hash": "3ae608ea6e3a09a9e6fedada89d928b441a2a725c7733039cb316d4c95078c62",
+          "path": ".github/workflows/pages.yml"
+        },
+        {
+          "hash": "f9259bc6de834201c9301d94fe852450812d2d61179db604505538a63b0fa5e5",
+          "path": ".github/workflows/release.yml"
+        }
+      ],
+      "globs": [
+        ".github/**"
+      ],
+      "importConfidence": "full",
+      "name": ".github",
+      "origin": "authored",
+      "role": "config",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "exports": [
+            "survey"
+          ],
+          "hash": "cb08309ae450b189ffa0d9ddc08d42f4a9fbce129d639ff5113efb546caa55fe",
+          "importsFiles": [
+            "packages/core/index.js"
+          ],
+          "path": "packages/bench/index.js"
+        },
+        {
+          "hash": "772517a03e103900f6aeaaac62682320c044f4b3f5ab14b6cde862a94161bcdb",
+          "path": "packages/bench/package.json"
+        }
+      ],
+      "globs": [
+        "packages/bench/**"
+      ],
+      "importConfidence": "full",
+      "name": "bench",
+      "origin": "authored",
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 3,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "entry": "restore",
+          "entryRule": 4,
+          "exports": [
+            "check",
+            "match",
+            "restore",
+            "settings"
+          ],
+          "failurePaths": [
+            {
+              "in": "check",
+              "kind": "throw",
+              "line": 11
+            }
+          ],
+          "hash": "c98f66c11639e8e60af1e5106336778d50be81da3ecb90fbf18fe94e36ea3e55",
+          "path": "packages/core/index.js",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 37,
+                  "name": "start",
+                  "target": null
+                },
+                {
+                  "line": 44,
+                  "name": "replies",
+                  "target": null,
+                  "via": "plan"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "match"
+            },
+            {
+              "calls": [
+                {
+                  "line": 37,
+                  "name": "start",
+                  "target": null,
+                  "via": "match"
+                },
+                {
+                  "line": 44,
+                  "name": "replies",
+                  "target": null,
+                  "via": "plan"
+                },
+                {
+                  "line": 91,
+                  "name": "choose",
+                  "target": null
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "restore"
+            }
+          ]
+        },
+        {
+          "hash": "24f21525d8869a1209c79a4f1c34072d2dc20d9d7a42e377f94234250c53b36f",
+          "path": "packages/core/package.json"
+        }
+      ],
+      "globs": [
+        "packages/core/**"
+      ],
+      "importConfidence": "full",
+      "name": "core",
+      "origin": "authored",
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 3,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "31ecf7aa9fa0d2a9b5959cd15f5b934626769f62abd00e06a727abaa34609f10",
+          "path": "docs/boss-fight.svg"
+        },
+        {
+          "hash": "884bda494c3e3a3f8cc0cbf942499fd8958d30b7123a5839b2ca286366e197d9",
+          "path": "docs/design.md"
+        },
+        {
+          "hash": "745136add7c68de6014163b3699c3e2b35bdf57eba25a091290dc9abd4be485c",
+          "path": "docs/mark.png"
+        },
+        {
+          "hash": "48b05d9b8c3bf880c66e2b0fe51a623069a3d5742310d3f6bd0f09b6275101ef",
+          "path": "docs/mark.svg"
+        }
+      ],
+      "globs": [
+        "docs/**"
+      ],
+      "importConfidence": "full",
+      "name": "docs",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "ab926ce9abd7743144918470c5373d3a66a0f0f7686a16a1199ea14648fe8b42",
+          "importsFiles": [
+            "packages/core/index.js"
+          ],
+          "path": "packages/ground/index.js"
+        },
+        {
+          "hash": "8ddbebd670fd6e1839e11500e63b93c7f6a90f186f41d223ae144c0677b09d89",
+          "path": "packages/ground/package.json"
+        }
+      ],
+      "globs": [
+        "packages/ground/**"
+      ],
+      "importConfidence": "full",
+      "name": "ground",
+      "origin": "authored",
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 3,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [
+        "lab/index.html"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "failurePaths": [
+            {
+              "kind": "throw",
+              "line": 125
+            },
+            {
+              "kind": "catch",
+              "line": 131
+            }
+          ],
+          "hash": "cfcd2e8535f43a4324dc4360f3675a7ed3bbb8d52285155d291c1e2628e8aa73",
+          "importOrder": [
+            "src/index.js",
+            "lab/board.js"
+          ],
+          "importsFiles": [
+            "lab/board.js",
+            "src/index.js"
+          ],
+          "path": "lab/app.js"
+        },
+        {
+          "exports": [
+            "board"
+          ],
+          "hash": "68bdbf6df0d20e61f65489b87cd0aafd85d20d864d161097854e3497778bd721",
+          "path": "lab/board.js"
+        },
+        {
+          "hash": "f7cd3b70299840cb46038c658948dbdf3ba627d5226e20af8b1290b1ca4f661e",
+          "path": "lab/index.html"
+        },
+        {
+          "hash": "84c1d65a8a5a2e8b6c1de5ab2bf78fb29ce228d97523b97ce959a80b4637658b",
+          "path": "lab/style.css"
+        }
+      ],
+      "globs": [
+        "lab/**"
+      ],
+      "importConfidence": "full",
+      "name": "lab",
+      "origin": "authored",
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+          "path": ".gitattributes"
+        },
+        {
+          "hash": "f79f99acbe526d135271d3dfd7854d3694c292582867bebbb3a6ce6515c383d8",
+          "path": ".gitignore"
+        },
+        {
+          "hash": "e0e4abdba1da547272ca5c202742562a588c51bc35dad1cf25c2c0d09863a76a",
+          "path": "CHANGELOG.md"
+        },
+        {
+          "hash": "d92383394170e26c26ababeebf51b53f9d00d176622659aa62b2a4578b14ead8",
+          "path": "CONTRIBUTING.md"
+        },
+        {
+          "hash": "291f91a9e443f59ac263a8b8dc996eb88c55a4eec1f4bb9a849d44dc8b3ff31d",
+          "path": "HANDBOOK.md"
+        },
+        {
+          "hash": "eb4d87e8ad095f9c0cfc1c8bd13910b695bd39bd5e5972064f8b5027df6a3bdc",
+          "path": "LICENSE"
+        },
+        {
+          "hash": "ef9be4d323aa1e120f7cc3c940a707567dc2ce09ee15e8242f108596e73b911e",
+          "path": "README.es.md"
+        },
+        {
+          "hash": "7626bf48500851418c38857ac44fabc2cf161984f8a5ec61dd932ce5ba131ac8",
+          "path": "README.fr.md"
+        },
+        {
+          "hash": "e226a234cdf8211855bfe52549d7518354a6187c93b593ea33f821375a96aa2d",
+          "path": "README.hi.md"
+        },
+        {
+          "hash": "0bf8d1614e551252548ee7026614b420fdc44edb4f1acec671af692df4f2e6bf",
+          "path": "README.it.md"
+        },
+        {
+          "hash": "8f9b8dd7c10fb74dc09babd875bcc2b31cfa4ff7d7206141ca6fdaa0fae3957d",
+          "path": "README.ja.md"
+        },
+        {
+          "hash": "72f8604b2125867daa45cd7d2d91a61f0464a9c4b44ac6b86fc4cd0ac9bd8d31",
+          "path": "README.md"
+        },
+        {
+          "hash": "8d2d0d653d1dc09a24671687902610fa484e93570d9fd23b942dcef04c0d1fdb",
+          "path": "README.pt-BR.md"
+        },
+        {
+          "hash": "efd1fec9ed71ffc87668ea2ba79e770fb12b78d21fe4181dc602efb6cda873aa",
+          "path": "README.zh.md"
+        },
+        {
+          "hash": "d539cbdf931df5acfefc88b476177c8f0832a7913f5f39e98a22df3c5a4772ec",
+          "path": "SCORECARD.md"
+        },
+        {
+          "hash": "203f4b82d80bb914ce4c897b72ea0886250ac4e1751376f7279503db36730bef",
+          "path": "SECURITY.md"
+        },
+        {
+          "hash": "c808b371860fb0b6be01b33f69d3b802e2e0efb9ce544b3b41c91d3ccc35373b",
+          "path": "SHIP_GATE.md"
+        },
+        {
+          "hash": "5dc8c51936c98e3e5ea1515750e7f16683321735a78f03a82d23bd1be69cb57a",
+          "path": "package-lock.json"
+        },
+        {
+          "hash": "42447473c9d8392e74ec877d3dffc9925adff254b100c28e1275408cea2f7b1e",
+          "path": "package.json"
+        }
+      ],
+      "globs": [
+        "*"
+      ],
+      "importConfidence": "full",
+      "name": "root",
+      "origin": "authored",
+      "role": "config",
+      "testedBy": 1,
+      "testedByScript": true,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 5,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "5a2427fbd8869d77184aa4dd540565eeb5a862b47aacb48e232c0247b7db5df7",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "build"
+                }
+              ],
+              "purl": "pkg:npm/esbuild",
+              "specifier": "esbuild",
+              "typeOnly": false
+            }
+          ],
+          "importOrder": [
+            "src/index.js",
+            "lab/board.js"
+          ],
+          "importsFiles": [
+            "lab/board.js",
+            "src/index.js"
+          ],
+          "packages": [
+            {
+              "manifest": "package.json",
+              "purl": "pkg:npm/esbuild"
+            }
+          ],
+          "path": "scripts/build.js"
+        },
+        {
+          "entry": "call",
+          "entryRule": 1,
+          "hash": "176ffaf99229b56e2fb5b1ca77a199c6de02b7979ece214e70dc4fa0e092f5b6",
+          "path": "scripts/check-pack.js",
+          "sequences": []
+        }
+      ],
+      "globs": [
+        "scripts/**"
+      ],
+      "importConfidence": "full",
+      "name": "scripts",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 4,
+          "where": [
+            "temp"
+          ],
+          "writes": 0
+        }
+      ],
+      "outsideReads": 4,
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedNamed": [
+        {
+          "path": "scripts/check-pack.js",
+          "specifier": null,
+          "why": "dynamic"
+        }
+      ],
+      "unresolvedSites": 1
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "8e418967650de23722bacb59c65ebf9c46ebfde59d1f2f562f6dc2cf45c04ee5",
+          "importsFiles": [
+            "packages/core/index.js"
+          ],
+          "path": "packages/ship/index.js"
+        },
+        {
+          "hash": "989071a2b3525c12473dad049281a9062c5b086ab979311056511c3fe149316b",
+          "path": "packages/ship/package.json"
+        }
+      ],
+      "globs": [
+        "packages/ship/**"
+      ],
+      "importConfidence": "full",
+      "name": "ship",
+      "origin": "authored",
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 3,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 1,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "d2516589112f57e2f8b72d3d00782fbee3124f8ae9d54d8c1812d488d1f111fb",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "defineConfig"
+                }
+              ],
+              "purl": "pkg:npm/astro",
+              "specifier": "astro/config",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 4,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40tailwindcss/vite",
+              "specifier": "@tailwindcss/vite",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40tailwindcss/vite"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/astro"
+            }
+          ],
+          "path": "site/astro.config.mjs"
+        },
+        {
+          "hash": "0faea627ee6bae610adf2d8efdd8a2a8d6da05dc4c80dbf3cdbbc16064c27361",
+          "path": "site/package-lock.json"
+        },
+        {
+          "hash": "8f3109ce2dea83628b48870e5322b6298ba6e4428545be7716e6da1ddf134abb",
+          "path": "site/package.json"
+        },
+        {
+          "hash": "48b05d9b8c3bf880c66e2b0fe51a623069a3d5742310d3f6bd0f09b6275101ef",
+          "path": "site/public/favicon.svg"
+        },
+        {
+          "hash": "c29790069c825fa597928587cb3d8b229337b272984e7aa4f0e369435f5777c1",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 4,
+              "names": [
+                {
+                  "name": "chromium"
+                }
+              ],
+              "purl": "pkg:npm/playwright-core",
+              "specifier": "playwright-core",
+              "typeOnly": false
+            }
+          ],
+          "importsFiles": [
+            "src/index.js"
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/playwright-core"
+            }
+          ],
+          "path": "site/scripts/check.mjs"
+        },
+        {
+          "hash": "e084cac62f481e39ed74622131743d837fdd8b08c908b6cb29364f14c3cd8deb",
+          "path": "site/scripts/copy.mjs"
+        },
+        {
+          "hash": "394ddaef36ade7296f8b94b0488373752c759c93bb231ec77ff4d02a8ad76c5f",
+          "path": "site/scripts/measure.mjs"
+        },
+        {
+          "hash": "c99fcb2deb18aefc10f5dea9998860b9647d00f8664789de57856de4b98a22b7",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 10,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/components/MarkdownContent.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 11,
+              "names": [
+                {
+                  "name": "wrapAccessibleTablesHtml"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/accessible-tables",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
+          "path": "site/src/components/MarkdownContent.astro"
+        },
+        {
+          "hash": "162d4923bfef0a7becac195418ada3878b4865cd056379cae5b3e90323ff6d85",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 11,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/components/Search.astro",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            }
+          ],
+          "path": "site/src/components/Search.astro"
+        },
+        {
+          "constantOnly": true,
+          "hash": "ee756dfba4122d2acc94a39b2555d9f200fff56a87a8c0b10f9cd01df26a8b62",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "docsLoader"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/loaders",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "docsSchema"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/schema",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            }
+          ],
+          "path": "site/src/content.config.ts"
+        },
+        {
+          "hash": "77ef7a9353879d002c89bc22ae5208e00bc95531203ef10e2aa29d148f848baf",
+          "path": "site/src/content/docs/handbook/author.md"
+        },
+        {
+          "hash": "d4fa82a1783c2e72589df40c7a3718b45294a17ede4f1e1f5465d633bb9e480c",
+          "path": "site/src/content/docs/handbook/evidence.md"
+        },
+        {
+          "hash": "e7063ca56791255f77ceaa5fa086f8b93f50a420180364a6cc03a57580f00ce4",
+          "path": "site/src/content/docs/handbook/ground.md"
+        },
+        {
+          "hash": "c88e163f3f2b729c84e9c0c3a1554d48db6165e70f4982feda6daf13f1bcda46",
+          "path": "site/src/content/docs/handbook/index.md"
+        },
+        {
+          "hash": "e25a1ef0885e41f0d02427b15377cd1577a52bfdb7f1f8c21e573984545ff194",
+          "path": "site/src/content/docs/handbook/ship.md"
+        },
+        {
+          "hash": "f0c2de3a6f9c01d8a376c21418f8b75460ce78a9f64ac0157eb9a34a301e30cb",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/BaseLayout.astro",
+              "typeOnly": false
+            }
+          ],
+          "importOrder": [
+            "site/src/styles/global.css",
+            "site/src/site-config.ts"
+          ],
+          "importsFiles": [
+            "site/src/site-config.ts",
+            "site/src/styles/global.css"
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
+          "path": "site/src/pages/index.astro"
+        },
+        {
+          "hash": "e5f37d3cdbe01db5e8ab15a335746fe8e1b16383c65a83b033092006109792bc",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 1,
+              "names": [
+                {
+                  "name": "SiteConfig",
+                  "type": true
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme",
+              "typeOnly": true
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
+          "path": "site/src/site-config.ts"
+        },
+        {
+          "hash": "8e9df74ff6a3df0d662a827ed3ca921334c0b53c88743e91579c7dbb4c3eec37",
+          "path": "site/src/styles/global.css"
+        },
+        {
+          "hash": "81419fd21ce70e9153e7f2e373e39ad56f043f821fd4ea8084e2d2a1c0235445",
+          "path": "site/src/styles/starlight-custom.css"
+        },
+        {
+          "hash": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9",
+          "path": "site/tsconfig.json"
+        }
+      ],
+      "globs": [
+        "site/**"
+      ],
+      "importConfidence": "full",
+      "name": "site",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 0,
+          "where": [
+            "caller"
+          ],
+          "writes": 1
+        }
+      ],
+      "outsideWrites": 1,
+      "role": "site",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [
+        "src/cli.js",
+        "src/index.js"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "entry": "main",
+          "entryRule": 1,
+          "failurePaths": [
+            {
+              "in": "parse",
+              "kind": "catch",
+              "line": 20
+            },
+            {
+              "in": "parse",
+              "kind": "throw",
+              "line": 21
+            },
+            {
+              "in": "main",
+              "kind": "throw",
+              "line": 43
+            },
+            {
+              "in": "main",
+              "kind": "throw",
+              "line": 47
+            },
+            {
+              "kind": "catch",
+              "line": 58
+            }
+          ],
+          "hash": "74ebb32de435123588445b669bee7e790e2c80e2f40e84bf0bc3bc2a384ce921",
+          "importsFiles": [
+            "src/index.js"
+          ],
+          "path": "src/cli.js",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "branch": "task === 'replay' && args.length === 1",
+                  "inner": [
+                    {
+                      "line": 8,
+                      "name": "check",
+                      "target": {
+                        "file": "packages/core/index.js"
+                      },
+                      "via": "rules"
+                    },
+                    {
+                      "line": 11,
+                      "name": "restore",
+                      "target": {
+                        "file": "packages/core/index.js"
+                      }
+                    }
+                  ],
+                  "line": 40,
+                  "name": "replay",
+                  "target": {
+                    "file": "src/index.js"
+                  }
+                },
+                {
+                  "inner": [
+                    {
+                      "line": 8,
+                      "name": "check",
+                      "target": {
+                        "file": "packages/core/index.js"
+                      }
+                    }
+                  ],
+                  "line": 44,
+                  "name": "rules",
+                  "target": {
+                    "file": "src/index.js"
+                  }
+                },
+                {
+                  "branch": "task === 'analyze'",
+                  "line": 48,
+                  "name": "survey",
+                  "target": {
+                    "file": "src/index.js"
+                  }
+                },
+                {
+                  "line": 50,
+                  "name": "match",
+                  "target": {
+                    "file": "src/index.js"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": true,
+              "isDefaultExport": false,
+              "name": "main"
+            }
+          ]
+        },
+        {
+          "entry": "replay",
+          "entryRule": 4,
+          "exports": [
+            "replay",
+            "rules"
+          ],
+          "hash": "cc104b39173f7166bc7e47b69ede49a5310e392b91850dc189602748f512402a",
+          "importsFiles": [
+            "packages/bench/index.js",
+            "packages/core/index.js",
+            "packages/ground/index.js",
+            "packages/ship/index.js"
+          ],
+          "path": "src/index.js",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 8,
+                  "name": "check",
+                  "target": {
+                    "file": "packages/core/index.js"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "rules"
+            },
+            {
+              "calls": [
+                {
+                  "line": 8,
+                  "name": "check",
+                  "target": {
+                    "file": "packages/core/index.js"
+                  },
+                  "via": "rules"
+                },
+                {
+                  "inner": [
+                    {
+                      "line": 37,
+                      "name": "start",
+                      "target": null,
+                      "via": "match"
+                    },
+                    {
+                      "line": 44,
+                      "name": "replies",
+                      "target": null,
+                      "via": "plan"
+                    },
+                    {
+                      "line": 91,
+                      "name": "choose",
+                      "target": null
+                    }
+                  ],
+                  "line": 11,
+                  "name": "restore",
+                  "target": {
+                    "file": "packages/core/index.js"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "replay"
+            }
+          ]
+        }
+      ],
+      "globs": [
+        "src/**"
+      ],
+      "importConfidence": "full",
+      "name": "src",
+      "origin": "authored",
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 4,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "fb856741a99f1c62d2cde56910a915099c11c1ea68d4e36d6c5c70856445be64",
+          "path": "test/cli.test.js",
+          "spawns": [
+            "src/cli.js"
+          ],
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "edd9110f5e871f30441177f4b0eff4f2ba9cc9a2f9da2e6491e8e12d3b590f4c",
+          "importsFiles": [
+            "src/index.js"
+          ],
+          "path": "test/core.test.js",
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "35787763323b7498d2142337ae38a0cf3cc18611ca1326700e3462b08df55a45",
+          "importsFiles": [
+            "src/index.js"
+          ],
+          "path": "test/encounters.test.js",
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "ee2be9aa2c2944e415471992d051df059a82e818166ed7d90c55871522bc3572",
+          "importsFiles": [
+            "src/index.js"
+          ],
+          "path": "test/rules.test.js",
+          "testFramework": "node --test"
+        }
+      ],
+      "globs": [
+        "test/**"
+      ],
+      "importConfidence": "full",
+      "name": "test",
+      "origin": "authored",
+      "role": "test",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 0,
+      "unresolvedSites": 0
+    }
+  ],
+  "doors": [
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "2"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "3"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "4"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "node"
+          ],
+          "step": "5"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/ci.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "verify",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            },
+            {
+              "labels": [
+                "windows-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "os": "win32"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "22",
+                  "range": ">=22.0.0 <23.0.0-0"
+                },
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "${{ matrix.node }}"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "CI",
+      "permissions": [
+        "contents:read"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "enters": {
+            "file": "packages/bench/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "enters": {
+            "file": "packages/core/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ground/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ship/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "verify",
+          "path": "scripts/check-pack.js",
+          "runKind": "executes"
+        },
+        {
+          "job": "verify",
+          "path": "src/cli.js",
+          "runKind": "executes"
+        },
+        {
+          "directory": true,
+          "job": "verify",
+          "matched": true,
+          "path": "test/",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 3,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "files": 4,
+          "job": "verify",
+          "runner": "node --test",
+          "step": "4",
+          "through": [
+            "npm run verify",
+            "npm test"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "event": "pull_request"
+        },
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "push"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/setup-node"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "2"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "3"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "4"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "5"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "6"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "7"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "node"
+          ],
+          "step": "Measure line coverage and check the source patch"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "node"
+          ],
+          "step": "Play four positions in offline Chrome and verify the handbook"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/pages.yml",
+      "gated": [
+        {
+          "jobs": [
+            "build",
+            "deploy"
+          ],
+          "pushes": false,
+          "sends": [
+            "deploysPages"
+          ],
+          "stages": [],
+          "when": {
+            "branches": [
+              "main"
+            ],
+            "byHand": true,
+            "event": "push"
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "build",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        },
+        {
+          "basis": "declared",
+          "environment": {
+            "name": "github-pages"
+          },
+          "name": "deploy",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "Handbook and coverage",
+      "permissions": [
+        "contents:read",
+        "id-token:write",
+        "pages:write"
+      ],
+      "programs": [
+        "git"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 10
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "lab",
+          "depth": 1,
+          "enters": {
+            "file": "lab/board.js",
+            "from": "scripts/build.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 1,
+          "enters": {
+            "file": "src/index.js",
+            "from": "scripts/build.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "enters": {
+            "file": "packages/bench/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "enters": {
+            "file": "packages/core/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ground/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ship/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "build",
+          "path": "scripts/build.js",
+          "runKind": "executes"
+        },
+        {
+          "job": "build",
+          "matched": true,
+          "path": "site/astro.config.mjs",
+          "runKind": "executes",
+          "via": "astro build"
+        },
+        {
+          "job": "build",
+          "path": "site/scripts/check.mjs",
+          "runKind": "executes"
+        },
+        {
+          "job": "build",
+          "path": "site/scripts/copy.mjs",
+          "runKind": "executes"
+        },
+        {
+          "job": "build",
+          "path": "site/scripts/measure.mjs",
+          "runKind": "executes"
+        },
+        {
+          "directory": true,
+          "job": "build",
+          "matched": true,
+          "path": "site/src/",
+          "runKind": "executes",
+          "via": "astro build"
+        },
+        {
+          "directory": true,
+          "job": "build",
+          "matched": true,
+          "path": "test/",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 7,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "coverage": true,
+          "files": 4,
+          "job": "build",
+          "runner": "node --test",
+          "step": "7",
+          "through": [
+            "npm run coverage"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "event": "pull_request"
+        },
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "push"
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "untrackedLandings": [
+        "dist/",
+        "site/dist/"
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/deploy-pages",
+        "actions/setup-node",
+        "actions/upload-pages-artifact"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "git",
+            "node",
+            "test"
+          ],
+          "step": "Verify the selected release"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "3"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "4"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "5"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "node"
+          ],
+          "step": "6"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "sha256sum"
+          ],
+          "step": "7"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npm",
+            "sha256sum"
+          ],
+          "step": "Publish the archive tested offline"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/release.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "verify",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        },
+        {
+          "basis": "declared",
+          "name": "publish",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "0",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [
+        {
+          "job": "verify",
+          "path": "package.json"
+        }
+      ],
+      "name": "Publish Boss Fight to npm",
+      "permissions": [
+        "contents:read",
+        "id-token:write"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 4
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "enters": {
+            "file": "packages/bench/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "enters": {
+            "file": "packages/core/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ground/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ship/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "verify",
+          "path": "scripts/check-pack.js",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        },
+        {
+          "job": "verify",
+          "path": "src/cli.js",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        },
+        {
+          "directory": true,
+          "job": "verify",
+          "matched": true,
+          "path": "test/",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        }
+      ],
+      "runsCount": 3,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "packages": [
+          {
+            "dir": "",
+            "name": "@charter-worlds/boss-fight",
+            "registry": "npm"
+          }
+        ],
+        "publishes": true,
+        "publishesTo": [
+          "npm"
+        ],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "files": 4,
+          "job": "verify",
+          "runner": "node --test",
+          "step": "5",
+          "through": [
+            "npm run verify",
+            "npm test"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/download-artifact",
+        "actions/setup-node",
+        "actions/upload-artifact"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "entry": "src/index.js",
+      "file": "package.json",
+      "kind": "package",
+      "landings": [],
+      "mentions": [],
+      "name": "@charter-worlds/boss-fight",
+      "permissions": [],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "bench",
+          "depth": 1,
+          "enters": {
+            "file": "packages/bench/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 1,
+          "enters": {
+            "file": "packages/core/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 1,
+          "enters": {
+            "file": "packages/ground/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 1,
+          "enters": {
+            "file": "packages/ship/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "path": "src/index.js",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 1,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [],
+      "uses": [],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": "package.json",
+      "kind": "command",
+      "landings": [],
+      "mentions": [],
+      "name": "boss-fight",
+      "permissions": [],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "src",
+          "depth": 0,
+          "files": 2
+        },
+        {
+          "boundary": "bench",
+          "depth": 2,
+          "enters": {
+            "file": "packages/bench/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "core",
+          "depth": 2,
+          "enters": {
+            "file": "packages/core/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ground",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ground/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        },
+        {
+          "boundary": "ship",
+          "depth": 2,
+          "enters": {
+            "file": "packages/ship/index.js",
+            "from": "src/index.js"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "path": "src/cli.js",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 1,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [],
+      "uses": [],
+      "usesWorkflowToken": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "bench",
+      "kind": "file",
+      "to": "core"
+    },
+    {
+      "from": "ground",
+      "kind": "file",
+      "to": "core"
+    },
+    {
+      "from": "lab",
+      "kind": "file",
+      "to": "src"
+    },
+    {
+      "from": "scripts",
+      "kind": "file",
+      "to": "lab"
+    },
+    {
+      "from": "scripts",
+      "kind": "file",
+      "to": "src"
+    },
+    {
+      "from": "ship",
+      "kind": "file",
+      "to": "core"
+    },
+    {
+      "from": "site",
+      "kind": "file",
+      "to": "src"
+    },
+    {
+      "from": "src",
+      "kind": "file",
+      "to": "bench"
+    },
+    {
+      "from": "src",
+      "kind": "file",
+      "to": "core"
+    },
+    {
+      "from": "src",
+      "kind": "file",
+      "to": "ground"
+    },
+    {
+      "from": "src",
+      "kind": "file",
+      "to": "ship"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
+      "to": "src"
+    }
+  ],
+  "engine": "1.29.0",
+  "generatedFrom": {
+    "commit": "a96c93a2440799e77e08de203e8f0d5e03f9681e",
+    "tracked": 66
+  },
+  "landings": [
+    {
+      "readers": [],
+      "target": "dist",
+      "tracked": false,
+      "writers": [
+        {
+          "by": "scripts/build.js",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/scripts/copy.mjs",
+          "confidence": "ast"
+        }
+      ]
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/check-pack.js",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "docs/mark.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/build.js",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "docs/mark.svg",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/build.js",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "lab/app.js",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/build.js",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "lab/index.html",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/build.js",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "lab/style.css",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": ".github/workflows/release.yml",
+          "confidence": "config"
+        },
+        {
+          "by": "scripts/check-pack.js",
+          "call": "readFileSync",
+          "confidence": "ast"
+        },
+        {
+          "by": "src/cli.js",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "package.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/scripts/measure.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "packages",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "packages/bench",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "packages/core",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "packages/ground",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "packages/ship",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "CONTRIBUTING.md",
+          "call": "--prefix",
+          "confidence": "text"
+        },
+        {
+          "by": "site/scripts/check.mjs",
+          "call": "existsSync",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/scripts/check.mjs",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site",
+      "writers": []
+    },
+    {
+      "readers": [],
+      "target": "site/dist",
+      "tracked": false,
+      "writers": [
+        {
+          "by": "site/scripts/measure.mjs",
+          "confidence": "ast",
+          "untrackedInputs": true
+        }
+      ]
+    },
+    {
+      "readers": [
+        {
+          "by": "site/astro.config.mjs",
+          "call": "content-collection",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site/src/content/docs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/astro.config.mjs",
+          "call": "autogenerate",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site/src/content/docs/handbook",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/scripts/measure.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        },
+        {
+          "by": "test/cli.test.js",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "src/cli.js",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/scripts/measure.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "src/index.js",
+      "writers": []
+    }
+  ],
+  "manifests": [
+    {
+      "name": "@charter-worlds/boss-fight",
+      "path": "package.json",
+      "role": "root",
+      "roleFrom": "the root manifest",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@charter-worlds/boss-fight-bench",
+      "path": "packages/bench/package.json",
+      "private": true,
+      "role": "member",
+      "roleFrom": "workspaces in package.json",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@charter-worlds/boss-fight-core",
+      "path": "packages/core/package.json",
+      "private": true,
+      "role": "member",
+      "roleFrom": "workspaces in package.json",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@charter-worlds/boss-fight-ground",
+      "path": "packages/ground/package.json",
+      "private": true,
+      "role": "member",
+      "roleFrom": "workspaces in package.json",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@charter-worlds/boss-fight-ship",
+      "path": "packages/ship/package.json",
+      "private": true,
+      "role": "member",
+      "roleFrom": "workspaces in package.json",
+      "version": "1.0.0"
+    },
+    {
+      "name": "site",
+      "path": "site/package.json",
+      "private": true,
+      "role": "installed",
+      "roleFrom": "door Handbook and coverage, job build, step 3: npm ci in site",
+      "version": "0.0.1"
+    }
+  ],
+  "overlaps": [],
+  "packageDependencies": [
+    {
+      "field": "devDependencies",
+      "kind": "registry",
+      "manifest": "package.json",
+      "name": "esbuild",
+      "purl": "pkg:npm/esbuild",
+      "range": "0.28.2",
+      "version": "0.28.2",
+      "versionFrom": "package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@astrojs/starlight",
+      "purl": "pkg:npm/%40astrojs/starlight",
+      "range": "^0.42.0",
+      "version": "0.42.11",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@mcptoolshop/site-theme",
+      "purl": "pkg:npm/%40mcptoolshop/site-theme",
+      "range": "^2.4.3",
+      "version": "2.4.3",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@tailwindcss/vite",
+      "purl": "pkg:npm/%40tailwindcss/vite",
+      "range": "^4.2.0",
+      "version": "4.3.5",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "astro",
+      "purl": "pkg:npm/astro",
+      "range": "^7.3.1",
+      "version": "7.5.5",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "tailwindcss",
+      "purl": "pkg:npm/tailwindcss",
+      "range": "^4.2.0",
+      "version": "4.3.5",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "devDependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "playwright-core",
+      "purl": "pkg:npm/playwright-core",
+      "range": "1.65.2",
+      "version": "1.65.2",
+      "versionFrom": "site/package-lock.json"
+    }
+  ],
+  "packageFacts": 1,
+  "packagesPublished": [
+    {
+      "doors": [
+        "Publish Boss Fight to npm"
+      ],
+      "how": "named by the publish",
+      "manifest": "package.json",
+      "name": "@charter-worlds/boss-fight",
+      "purl": "pkg:npm/%40charter-worlds/boss-fight",
+      "repository": "https://github.com/charter-worlds/boss-fight",
+      "version": "1.0.0"
+    }
+  ],
+  "submodules": [],
+  "symlinks": [],
+  "testFiles": 4,
+  "unassigned": [],
+  "workspaces": [
+    "packages/bench",
+    "packages/core",
+    "packages/ground",
+    "packages/ship"
+  ]
+}

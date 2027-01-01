@@ -4,21 +4,28 @@ import { join, resolve, dirname } from 'node:path'
 import assert from 'node:assert/strict'
 import { pathToFileURL } from 'node:url'
 
-const { version } = JSON.parse(readFileSync('package.json'))
+const { name, version } = JSON.parse(readFileSync('package.json'))
+assert.equal(name, '@charter-worlds/boss-fight')
 const npm = process.env.npm_execpath || join(dirname(process.execPath),
   process.platform === 'win32' ? 'node_modules' : '../lib/node_modules', 'npm/bin/npm-cli.js')
 const call = (args, cwd) => execFileSync(process.execPath, args, { encoding:'utf8', cwd, timeout:60000 })
-call([npm,'pack','--silent'])
-const archive = resolve('boss-fight-'+version+'.tgz')
+const [packed] = JSON.parse(call([npm,'pack','--json']))
+assert.equal(packed.id, name+'@'+version)
+assert.equal(packed.filename, 'charter-worlds-boss-fight-'+version+'.tgz')
+const archive = resolve(packed.filename)
 const dir = mkdtempSync(join(process.cwd(), 'out-pack-'))
 call([npm, 'install', '--prefix', dir, '--ignore-scripts','--offline','--no-fund','--no-audit',archive],dir)
-const root = join(dir,'node_modules','boss-fight')
+const root = join(dir,'node_modules',name)
+assert.equal(JSON.parse(readFileSync(join(root,'package.json'))).name, name)
 const bin = join(root,'src','cli.js')
 assert.equal(call([bin,'--version'],dir).trim(),version)
 const data = call([bin,'play','ground','engineer'],dir)
 const { replay } = await import(pathToFileURL(join(root,'src','index.js')))
 assert.equal(replay(JSON.parse(data)).state.engineer,2)
-for (const file of ['README.md','LICENSE','dist/boss-fight.html','docs/design.md']) {
+for (const file of ['README.md','LICENSE','dist/boss-fight.html','docs/design.md','docs/mark.png']) {
   assert.ok(existsSync(join(root,file)), file)
 }
+const page = readFileSync(join(root, 'dist/boss-fight.html'), 'utf8')
+assert.ok(!page.includes('<!--BRAND-->') && page.includes('viewBox="0 0 64 64"'))
+assert.ok(readFileSync(join(root,'README.md'),'utf8').includes('docs/mark.png'))
 console.log('Installed offline and ran packaged CLI and JS API for',version)

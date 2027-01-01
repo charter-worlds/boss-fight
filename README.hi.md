@@ -2,7 +2,7 @@
   <a href="README.ja.md">日本語</a> | <a href="README.zh.md">中文</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.md">English</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt-BR.md">Português (BR)</a>
 </p>
 
-<p align="center"><img src="docs/mark.svg" alt="" width="64"></p>
+<p align="center"><img src="docs/mark.png" alt="Boss Fight" width="400"></p>
 
 # बॉस फाइट
 
