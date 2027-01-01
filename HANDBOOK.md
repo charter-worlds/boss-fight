@@ -1,5 +1,6 @@
-# Operator guide
+# Boss Fight handbook
 
+- [Follow the six-turn Godot recording](site/src/content/docs/handbook/quay.md) and [compare the cost of cover](https://charter-worlds.github.io/boss-fight/#experiment)
 - [Play and reset](site/src/content/docs/handbook/index.md)
 - [Ground rules](site/src/content/docs/handbook/ground.md) and [pursuit rules](site/src/content/docs/handbook/ship.md)
 - [Authoring and CLI](site/src/content/docs/handbook/author.md)

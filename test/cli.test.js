@@ -9,7 +9,7 @@ function run(args, input = '') {
 }
 test('CLI emits verifiable records and opening reports', () => {
   assert.match(run([]).stdout, /boss-fight play/)
-  assert.equal(run(['--version']).stdout.trim(), '1.0.0')
+  assert.equal(run(['--version']).stdout.trim(), '1.0.1')
   const r = run(['play','ground','engineer','guard','lift'])
   assert.equal(r.status,0)
   assert.equal(JSON.parse(run(['replay'], r.stdout).stdout).state.open, true)

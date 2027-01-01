@@ -5,7 +5,16 @@ sidebar:
   order: 4
 ---
 
-From a checkout, use Node.js 22.12 or newer. The modules have no runtime dependencies. Install the locked development tools to build the offline page.
+On Node.js 22.12 or newer, start in a new folder. Save the commands you give the captain and verify the record before trying a different policy.
+
+```sh
+npm install @charter-worlds/boss-fight
+npx boss-fight play ship fire fire --config '{"gap":2}' | npx boss-fight replay
+```
+
+## Build from source
+
+The modules have no runtime dependencies. Install the locked development tools to build the offline page.
 
 ```sh
 npm ci
@@ -16,12 +25,14 @@ node src/cli.js replay < duel.json
 node src/cli.js analyze ground --config '{"shelter":1}'
 ```
 
-These examples use a POSIX shell. In PowerShell 7, pipe the output of play directly into replay or use `Get-Content -Raw duel.json | node src/cli.js replay`. For the packaged command, install the release archive in an empty folder with `npm install ./boss-fight-1.0.0.tgz` and use `npx --no-install boss-fight --help`.
+These examples use a POSIX shell. In PowerShell 7, pipe the output of play directly into replay or use `Get-Content -Raw duel.json | node src/cli.js replay`.
 
 ## A different captain
 
+Save this example as `chase.mjs` in the folder where you installed the package. Run it with `node chase.mjs`.
+
 ```js
-import { match, ship, replay, survey } from './src/index.js'
+import { match, ship, replay, survey } from '@charter-worlds/boss-fight'
 
 const chase = state => {
   const legal = ship.replies(state)

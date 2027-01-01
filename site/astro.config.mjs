@@ -9,10 +9,10 @@ export default defineConfig({
   base: '/boss-fight',
   integrations: [
     starlight({
-      title: 'boss-fight',
+      title: 'Boss Fight',
       description: 'A turn-based tactics lab for ground and ship encounters',
       disable404Route: true,
-      logo: { src: '../docs/mark.svg', replacesTitle: false },
+      logo: { src: '../docs/mark.svg', alt: 'Boss Fight', href: '/boss-fight/', replacesTitle: false },
       favicon: '/favicon.svg',
       components: {
         Search: './src/components/Search.astro',

@@ -8,6 +8,9 @@ const bundle = await build({
   target: 'es2022', legalComments: 'none', charset: 'utf8'
 })
 const page = readFileSync('lab/index.html','utf8')
+  .replace('<!--BRAND-->', () => readFileSync('docs/mark.svg','utf8')
+    .replace('<svg ', '<svg aria-hidden="true" ')
+    .replace('width="64" height="64"', 'width="36" height="36"'))
   .replace('/*STYLE*/', () => readFileSync('lab/style.css','utf8'))
   .replace('/*SCRIPT*/', () => bundle.outputFiles[0].text)
 mkdirSync('dist', { recursive:true })
