@@ -25,7 +25,7 @@ assert.equal(call([bin,'--version'],dir).trim(),version)
 const data = call([bin,'play','ground','engineer'],dir)
 const { replay } = await import(pathToFileURL(join(root,'src','index.js')))
 assert.equal(replay(JSON.parse(data)).state.engineer,2)
-for (const file of ['README.md','LICENSE','dist/boss-fight.html','docs/design.md','docs/mark.png']) {
+for (const file of ['README.md','LICENSE','THIRD_PARTY_NOTICES.md','dist/boss-fight.html','docs/design.md','docs/mark.png']) {
   assert.ok(existsSync(join(root,file)), file)
 }
 const page = readFileSync(join(root, 'dist/boss-fight.html'), 'utf8')

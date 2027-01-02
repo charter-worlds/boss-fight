@@ -100,3 +100,36 @@ test('CI and security workflows enforce least privilege, concurrency, and SHA pi
   assert.match(ci, /npm_config_ignore_scripts:\s*'true'/)
   assert.ok(ci.indexOf('Record the reviewed npm archive') < ci.indexOf('shipcheck:'))
 })
+
+test('THIRD_PARTY_NOTICES.md stays in parity with root and site lockfiles', () => {
+  assert.ok(existsSync('THIRD_PARTY_NOTICES.md'))
+  const notices = readFileSync('THIRD_PARTY_NOTICES.md', 'utf8')
+  const lines = notices.split(/\r?\n/)
+  const rootPkg = JSON.parse(readFileSync('package.json', 'utf8'))
+  assert.equal(rootPkg.dependencies, undefined)
+  assert.ok(rootPkg.files.includes('THIRD_PARTY_NOTICES.md'))
+  const checkPack = readFileSync('scripts/check-pack.js', 'utf8')
+  assert.ok(checkPack.includes("'THIRD_PARTY_NOTICES.md'"))
+
+  const copyleft = /\b(LGPL|MPL|GPL|AGPL|CDDL|EPL|SSPL)\b/i
+  let documented = 0
+  for (const lockPath of ['package-lock.json', 'site/package-lock.json']) {
+    const lock = JSON.parse(readFileSync(lockPath, 'utf8'))
+    for (const [pkgPath, entry] of Object.entries(lock.packages || {})) {
+      if (!pkgPath || !entry.license || !copyleft.test(entry.license)) continue
+      const marker = 'node_modules/'
+      const idx = pkgPath.lastIndexOf(marker)
+      const pkgName = idx === -1 ? pkgPath : pkgPath.slice(idx + marker.length)
+      assert.ok(
+        lines.some(line =>
+          line.includes(`\`${pkgName}\``) &&
+          line.includes(`\`${entry.version}\``) &&
+          line.includes(`\`${entry.license}\``)
+        ),
+        `THIRD_PARTY_NOTICES.md must document ${pkgName}@${entry.version} (${entry.license}) from ${lockPath}`
+      )
+      documented += 1
+    }
+  }
+  assert.equal(documented, 26)
+})
