@@ -54,6 +54,11 @@ try {
     assert.equal(await page.locator('#film').evaluate(v=>v.paused),true)
     await page.locator('#chapters button').first().waitFor()
     await page.evaluate(()=>document.fonts.ready)
+    if (width <= 680) {
+      const actions = await page.locator('.actions').boundingBox()
+      const figure = await page.locator('figure#quay').boundingBox()
+      assert.ok(actions.y + actions.height <= figure.y + 1, 'Actions must visually precede video figure to match DOM focus order')
+    }
     if (width <= 390) {
       const brand = await page.locator('header > a').first().boundingBox()
       const menu = await page.locator('header summary').boundingBox()

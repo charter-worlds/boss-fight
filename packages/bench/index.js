@@ -1,9 +1,9 @@
-import { check } from '../core/index.js'
+import { check, freeze } from '../core/index.js'
 
 // Explore every player line against one fixed, state-only policy.
 // Keep the witness, so a high score can always be checked in play.
 export function survey(lane, config = {}, choose = lane.choose, budget = 100000) {
-  const initial = lane.start(config)
+  const initial = freeze(structuredClone(lane.start(config)))
   const counts = {}
   let nodes = 0
   function visit(s) {
@@ -16,7 +16,7 @@ export function survey(lane, config = {}, choose = lane.choose, budget = 100000)
     const reply = choose(s)
     check(lane.replies(s).includes(reply), 'REPLY', 'Illegal opposing order.')
     const choices = lane.orders(s).map(({ id }) => {
-      const next = lane.resolve(s, id, reply).state
+      const next = freeze(structuredClone(lane.resolve(s, id, reply).state))
       const result = visit(next)
       return { ...result, line: [id, ...result.line] }
     })

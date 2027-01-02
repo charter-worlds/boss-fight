@@ -99,3 +99,10 @@ site-search button[data-open-modal] > kbd {
   border-radius: var(--ec-brdRad);
   overflow: hidden;
 }
+
+/* WCAG 2.2 SC 1.4.11 (>= 3.0:1) non-text contrast for interactive control borders */
+site-search button[data-open-modal],
+starlight-theme-select select,
+.pagination-links a {
+  border-color: #71717a;
+}

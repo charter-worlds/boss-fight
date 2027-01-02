@@ -29,7 +29,6 @@
     "packages",
     "lab",
     "dist",
-    "scripts/build.js",
     "CONTRIBUTING.md",
     "HANDBOOK.md",
     "site/src/content/docs/handbook",

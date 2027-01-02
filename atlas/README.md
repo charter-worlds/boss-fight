@@ -1,26 +1,34 @@
 # boss-fight: how it works
 
-Mapped at 2027-01-01 from commit e8f464f by Atlas 1.29.0.
+Mapped at 2027-01-02 from commit 2b3af26 by Atlas 1.28.0.
 
 ## What this is
 
 Boss Fight lets designers play and replay turn-based encounters and compare how a change to the starting position affects the outcome. Publishing requires a manual run on a matching version tag. (written by a person)
 
-12 parts, mostly JavaScript (19 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 5 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run boss-fight.
+12 parts, mostly JavaScript (20 files), Astro (3), CSS (3), TypeScript (2) and HTML (1). Work enters through 8 doors; the busiest is Handbook and coverage, which reaches 9 parts. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run boss-fight.
 
-## What changed since 2027-01-01 (a96c93a)
+## What changed since 2027-01-01 (e8f464f)
 
-- Handbook and coverage now also runs site/scripts/check-landing.mjs.
-- site/src/content/docs/handbook/quay.md is now read by scripts/check-pack.js.
-- 5 files added and 25 changed content, across 5 parts.
+- CodeQL (.github/workflows/codeql.yml) is a new door. It starts on a pull request to main; on a push to main; on a schedule (`37 6 * * 1`), Monday at 06:37 UTC; or by hand. It runs no file this map can see.
+- Dependency Review (.github/workflows/dependency-review.yml) is a new door. It starts on a pull request. It runs no file this map can see.
+- OpenSSF Scorecard (.github/workflows/scorecard.yml) is a new door. It starts on a `branch_protection_rule` event; on a schedule (`29 17 * * 5`), Friday at 17:29 UTC; or by hand. It runs no file this map can see.
+- .github/dependabot.yml is now read by test/accessibility-and-hardening.test.js.
+- .github/workflows/ci.yml is now read by test/accessibility-and-hardening.test.js.
+- .github/workflows/codeql.yml is now read by test/accessibility-and-hardening.test.js.
+- And 17 more new writers and readers of places.
+- 5 files added and 19 changed content, across 10 parts.
 
 ## What comes in
 
-1. **Handbook and coverage.** On a pull request; on a push to main; or by hand. Runs scripts/build.js, site/scripts/check-landing.mjs, site/scripts/check.mjs and 9 more.
+1. **Handbook and coverage.** On a pull request; on a push to main; or by hand. Runs scripts/build.js, site/scripts/check-landing.mjs, site/scripts/check.mjs and 10 more.
 2. **CI.** On a pull request; on a push to main. Runs scripts/check-pack.js, src/cli.js and test/.
 3. **Publish Boss Fight to npm.** By hand. On a tag push, it runs scripts/check-pack.js, src/cli.js and test/.
-4. **@charter-worlds/boss-fight** (the package's entry, not published from here). Loads src/index.js.
-5. **boss-fight** (a command people run). Runs src/cli.js.
+4. **CodeQL.** On a pull request to main; on a push to main; on a schedule (`37 6 * * 1`), Monday at 06:37 UTC; or by hand. Runs no file this map can see.
+5. **Dependency Review.** On a pull request. Runs no file this map can see.
+6. **OpenSSF Scorecard.** On a `branch_protection_rule` event; on a schedule (`29 17 * * 5`), Friday at 17:29 UTC; or by hand. Runs no file this map can see.
+7. **@charter-worlds/boss-fight** (the package's entry, not published from here). Loads src/index.js.
+8. **boss-fight** (a command people run). Runs src/cli.js.
 
 ## What happens through Handbook and coverage
 
@@ -40,6 +48,12 @@ Handbook and coverage writes only to dist/ and site/dist/, which are not tracked
 **CI** runs scripts/check-pack.js, src/cli.js and test/, reaches bench, core, ground and ship, and uploads coverage to Codecov.
 
 **Publish Boss Fight to npm** runs scripts/check-pack.js, src/cli.js and test/ on a tag push, reaches bench, core, ground and ship, and publishes a package to npm, chosen at run time.
+
+**CodeQL** runs no file this map can see and scans code with CodeQL.
+
+**Dependency Review** runs no file this map can see and reviews dependency changes.
+
+**OpenSSF Scorecard** runs no file this map can see and uploads a SARIF report to code scanning.
 
 **@charter-worlds/boss-fight** (the package's entry, not published from here) loads src/index.js and reaches bench, core, ground and ship.
 

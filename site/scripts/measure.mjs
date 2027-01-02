@@ -51,6 +51,7 @@ if (base) {
 mkdirSync('site/dist/coverage', { recursive: true });
 writeFileSync('site/dist/coverage/index.html', `<!doctype html><html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'">
 <title>Line coverage · Boss Fight</title>
 <style>body{background:#10222b;color:#f1faf9;font:1rem system-ui;max-width:44rem;margin:8vh auto;padding:1rem}a{color:#9de5ce}table{width:100%;border-collapse:collapse}th,td{padding:.6em .2em;text-align:right;border-bottom:1px solid #53646c}td:first-child,th:first-child{text-align:left}</style>
 <a href="../">← Boss Fight</a><h1>Line coverage</h1><p>Node.js test runner · CLI and rules</p>

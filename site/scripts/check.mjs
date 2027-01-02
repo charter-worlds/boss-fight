@@ -6,7 +6,7 @@ import { survey, ground, ship, replay } from '../../src/index.js'
 
 assert.deepEqual(readFileSync('site/dist/play/index.html'), readFileSync('dist/boss-fight.html'))
 assert.ok(existsSync('site/dist/pagefind/pagefind.js') || existsSync('site/dist/_pagefind/pagefind.js'))
-for (const chapter of ['','ground','ship','author','evidence']) {
+for (const chapter of ['','ground','ship','quay','author','evidence']) {
   assert.ok(existsSync('site/dist/handbook/'+chapter+'/index.html'))
 }
 const browser = await chromium.launch({ channel:'chrome', args:['--disable-gpu','--disable-webgl'] })
@@ -20,12 +20,18 @@ try {
   await page.goto(pathToFileURL('site/dist/play/index.html').href)
   const click = selector => page.locator(selector).click()
   const value = selector => page.locator(selector).innerText()
+  assert.equal(await page.locator('meta[http-equiv="Content-Security-Policy"]').count(), 1)
+  assert.equal(await page.locator('a.skip-link[href="#main"]').count(), 1)
+  assert.equal(await page.locator('main#main').count(), 1)
   await click('details:last-child summary')
   for (const lane of [ground, ship]) for (const [i,v] of lane.variants.entries()) {
     await click('#'+lane.id)
     if (i) await click('#variant')
     const report = survey(lane,v.config)
     assert.ok((await value('#analysis')).includes(report.line.join(' → ')))
+    assert.equal(await page.locator('#analysis table caption').count(), 1)
+    assert.equal(await page.locator('#analysis table thead th[scope="col"]').count(), 4)
+    assert.ok(await page.locator('#analysis table tbody tr').count() >= 1)
     for (const order of report.line) {
       const label = lane.orders(lane.start()).find(o => o.id===order)?.label ??
         ({ lift:'Lift the gate', breach:'Shoot the latch', fire:'Return fire' })[order]
