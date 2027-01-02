@@ -20,6 +20,6 @@
     "tailwindcss": "^4.2.0"
   },
   "devDependencies": {
-    "playwright-core": "1.65.2"
+    "playwright-core": "1.66.1"
   }
 }
