@@ -42,7 +42,8 @@
     "README.it.md",
     "README.pt-BR.md",
     "CHANGELOG.md",
-    "SECURITY.md"
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "devDependencies": { "esbuild": "0.28.2" },
   "scripts": {
