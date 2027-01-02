@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0d1b21">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; object-src 'none'">
 <title>Boss Fight · Tactics lab</title>
 <style>/*STYLE*/</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header>
   <div class="brand"><!--BRAND-->BOSS FIGHT <small>TACTICS LAB</small></div>
   <nav aria-label="Encounter"><button id="ground">01 &nbsp; Ground</button><button id="ship">02 &nbsp; Ships</button></nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <div class="intro">
     <div><h1 id="title"></h1><p id="goal"></p></div>
     <div class="tools"><button id="variant"></button><button id="restart">↻ Restart</button></div>

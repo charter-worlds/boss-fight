@@ -234,7 +234,7 @@ const trials = [2, 1].map(shelter => ({
   figcaption span:first-child{color:#ede8d8;font:normal 1.36rem Georgia,serif;text-transform:none;letter-spacing:-.02em}
   figcaption b{color:#76878a;margin-inline:.35rem}
   .signal{background:#eabe7e;margin:0 .7rem .2rem .15rem}
-  .projection{background:#050c10;box-shadow:0 0 0 1px #3c545b,0 14px 45px #0003}
+  .projection{background:#050c10;box-shadow:0 0 0 1px #6b858f,0 14px 45px #0003}
   video{width:100%;height:auto;aspect-ratio:8/5;display:block}
   .projection:fullscreen{display:flex;flex-direction:column;justify-content:center}
   .projection:fullscreen video{max-height:calc(100% - 48px)}
@@ -244,7 +244,7 @@ const trials = [2, 1].map(shelter => ({
   #transport button:hover{background:#233943;color:white}
   #transport input{flex:1;min-width:0;cursor:pointer}
   #chapters:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.05rem}
-  #chapters button{cursor:pointer;text-align:left;border-top:2px solid #31434a;display:flex;gap:.55rem;padding:.8rem .3rem .65rem 0;align-items:baseline;color:#bcced0;font-size:.93rem}
+  #chapters button{cursor:pointer;text-align:left;border-top:2px solid #6b858f;display:flex;gap:.55rem;padding:.8rem .3rem .65rem 0;align-items:baseline;color:#bcced0;font-size:.93rem}
   #chapters button[aria-current=true]{border-color:#edc58c;color:#ffe2ac}
   #chapters button:hover{border-color:#b0ded5;color:white}
   time{color:#84caba;letter-spacing:0}
@@ -280,12 +280,12 @@ const trials = [2, 1].map(shelter => ({
     section{gap:2rem}section p{max-width:62ch}
   }
   @media(max-width:680px){
-    .intro{display:contents}
-    .opening{gap:1rem;padding-top:1.5rem}
+    .intro{grid-template-columns:1fr;gap:1rem}
+    .opening{gap:1.25rem;padding-top:1.5rem}
     .eyebrow,h1,.lede,.about,.actions{grid-column:1;grid-row:auto}
     h1{font-size:clamp(2.65rem,11.5vw,4.3rem)}
-    .lede,.about{max-width:none}.about{order:3}.actions{order:2}
-    figure{order:1;margin-top:.4rem}
+    .lede,.about{max-width:none}
+    figure{margin-top:.25rem}
     figcaption{font-size:.64rem;letter-spacing:0}
     figcaption span:first-child{font-size:1.15rem}
     figcaption b{margin-inline:.05rem}

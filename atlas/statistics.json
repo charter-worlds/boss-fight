@@ -224,18 +224,18 @@
         "path": ".gitattributes"
       },
       {
-        "commits": 1,
-        "lines": 26,
+        "commits": 2,
+        "lines": 76,
         "path": ".github/workflows/ci.yml"
       },
       {
-        "commits": 1,
-        "lines": 57,
+        "commits": 2,
+        "lines": 59,
         "path": ".github/workflows/pages.yml"
       },
       {
         "commits": 1,
-        "lines": 77,
+        "lines": 91,
         "path": ".github/workflows/release.yml"
       },
       {
@@ -244,8 +244,8 @@
         "path": ".gitignore"
       },
       {
-        "commits": 1,
-        "lines": 9,
+        "commits": 2,
+        "lines": 17,
         "path": "CHANGELOG.md"
       },
       {
@@ -254,8 +254,8 @@
         "path": "CONTRIBUTING.md"
       },
       {
-        "commits": 1,
-        "lines": 8,
+        "commits": 2,
+        "lines": 11,
         "path": "HANDBOOK.md"
       },
       {
@@ -265,47 +265,47 @@
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.es.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.fr.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.hi.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.it.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.ja.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 79,
         "path": "README.pt-BR.md"
       },
       {
         "commits": 2,
-        "lines": 49,
+        "lines": 71,
         "path": "README.zh.md"
       },
       {
-        "commits": 1,
-        "lines": 12,
+        "commits": 2,
+        "lines": 14,
         "path": "SCORECARD.md"
       },
       {
@@ -314,13 +314,13 @@
         "path": "SECURITY.md"
       },
       {
-        "commits": 1,
-        "lines": 70,
+        "commits": 2,
+        "lines": 74,
         "path": "SHIP_GATE.md"
       },
       {
         "commits": 1,
-        "lines": 100,
+        "lines": 103,
         "path": "atlas/README.md"
       },
       {
@@ -330,18 +330,23 @@
       },
       {
         "commits": 1,
-        "lines": 539,
+        "lines": 580,
         "path": "atlas/page.json"
       },
       {
         "commits": 1,
-        "lines": 595,
+        "lines": 635,
         "path": "atlas/statistics.json"
       },
       {
         "commits": 1,
-        "lines": 2479,
+        "lines": 2591,
         "path": "atlas/structure.json"
+      },
+      {
+        "commits": 1,
+        "lines": 6,
+        "path": "codecov.yml"
       },
       {
         "commits": 1,
@@ -385,12 +390,12 @@
       },
       {
         "commits": 2,
-        "lines": 545,
+        "lines": 549,
         "path": "package-lock.json"
       },
       {
         "commits": 2,
-        "lines": 54,
+        "lines": 65,
         "path": "package.json"
       },
       {
@@ -440,12 +445,12 @@
       },
       {
         "commits": 2,
-        "lines": 41,
+        "lines": 43,
         "path": "scripts/check-pack.js"
       },
       {
-        "commits": 1,
-        "lines": 36,
+        "commits": 2,
+        "lines": 40,
         "path": "site/astro.config.mjs"
       },
       {
@@ -465,6 +470,21 @@
       },
       {
         "commits": 1,
+        "lines": 0,
+        "path": "site/public/quay.mp4"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/quay.webp"
+      },
+      {
+        "commits": 1,
+        "lines": 145,
+        "path": "site/scripts/check-landing.mjs"
+      },
+      {
+        "commits": 1,
         "lines": 78,
         "path": "site/scripts/check.mjs"
       },
@@ -479,8 +499,8 @@
         "path": "site/scripts/measure.mjs"
       },
       {
-        "commits": 1,
-        "lines": 17,
+        "commits": 2,
+        "lines": 34,
         "path": "site/src/components/MarkdownContent.astro"
       },
       {
@@ -495,7 +515,7 @@
       },
       {
         "commits": 2,
-        "lines": 46,
+        "lines": 61,
         "path": "site/src/content/docs/handbook/author.md"
       },
       {
@@ -509,9 +529,14 @@
         "path": "site/src/content/docs/handbook/ground.md"
       },
       {
-        "commits": 1,
-        "lines": 28,
+        "commits": 2,
+        "lines": 85,
         "path": "site/src/content/docs/handbook/index.md"
+      },
+      {
+        "commits": 1,
+        "lines": 46,
+        "path": "site/src/content/docs/handbook/quay.md"
       },
       {
         "commits": 1,
@@ -519,13 +544,13 @@
         "path": "site/src/content/docs/handbook/ship.md"
       },
       {
-        "commits": 1,
-        "lines": 42,
+        "commits": 2,
+        "lines": 367,
         "path": "site/src/pages/index.astro"
       },
       {
-        "commits": 1,
-        "lines": 23,
+        "commits": 2,
+        "lines": 33,
         "path": "site/src/site-config.ts"
       },
       {
@@ -554,8 +579,8 @@
         "path": "src/index.js"
       },
       {
-        "commits": 1,
-        "lines": 30,
+        "commits": 2,
+        "lines": 32,
         "path": "test/cli.test.js"
       },
       {
@@ -579,9 +604,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-01T14:11:10.713Z",
+  "generatedAt": "2027-01-02T06:04:44.821Z",
   "generatedFrom": {
-    "commit": "e8f464f6145c6457c2918a9870b25d33b9b64096"
+    "commit": "2b3af261aa59c3da805760fdf488a50d49b83c0a"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -593,7 +618,7 @@
   },
   "pairs": [],
   "parameters": {
-    "appliedChangesetLimit": 19,
+    "appliedChangesetLimit": 20.25,
     "changeset": 50,
     "changesetFraction": 0.25,
     "cohesionDrop": 0.2,
@@ -602,8 +627,8 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-01T06:27:59-05:00",
-    "inScopeFiles": 76,
+    "headDate": "2027-01-01T09:13:43-05:00",
+    "inScopeFiles": 81,
     "pinnedStart": null,
     "priorFloor": "fallen",
     "qualifyingCommits": 0,
@@ -611,7 +636,7 @@
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-05T11:27:59.000Z",
+    "since": "2026-07-05T14:13:43.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

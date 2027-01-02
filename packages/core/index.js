@@ -25,7 +25,7 @@ export function settings(input, ranges) {
   return result
 }
 
-function freeze(value) {
+export function freeze(value) {
   if (value && typeof value === 'object') {
     for (const child of Object.values(value)) freeze(child)
     Object.freeze(value)
@@ -76,6 +76,7 @@ function equal(a, b) {
   if (a === b) return true
   if (!a || !b || typeof a !== 'object' || typeof b !== 'object' ||
       Array.isArray(a) !== Array.isArray(b)) return false
+  if (Array.isArray(a) && a.length !== b.length) return false
   return Object.keys(a).length === Object.keys(b).length &&
     Object.keys(a).every(k => Object.hasOwn(b, k) && equal(a[k], b[k]))
 }

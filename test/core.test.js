@@ -35,7 +35,8 @@ test('replay validates state, reply, text, shape and record format', () => {
     r => { r.steps[0].events[0] = 'different' },
     r => { r.extra = 1 },
     r => { r.steps[0].state = null },
-    r => { r.steps[0].events = {} }
+    r => { r.steps[0].events = {} },
+    r => { r.steps[0].events.length += 1 }
   ]) {
     const copy = structuredClone(good)
     mutate(copy)
@@ -58,4 +59,23 @@ test('limits, bad responses and deadlocks fail loudly', () => {
   assert.throws(() => survey(ground, {}, ground.choose, 1), {code:'LIMIT'})
   assert.throws(() => survey(ship, {}, () => 'no'), {code:'REPLY'})
   assert.throws(() => survey({...ground, orders: () => []}), {code:'DEADLOCK'})
+})
+test('survey freezes state and config so mutations cannot leak across branches', () => {
+  assert.throws(() => survey(ground, {}, s => {
+    s.engineerHp = 0
+    return ground.choose(s)
+  }), TypeError)
+  assert.throws(() => survey(ground, {}, s => {
+    s.config.clock = 99
+    return ground.choose(s)
+  }), TypeError)
+  const mutatingLane = {
+    ...ground,
+    resolve(s, id, reply) {
+      const out = ground.resolve(s, id, reply)
+      if (s.turn === 2) s.guardHp = 0
+      return out
+    }
+  }
+  assert.throws(() => survey(mutatingLane), TypeError)
 })

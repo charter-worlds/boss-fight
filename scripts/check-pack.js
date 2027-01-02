@@ -12,6 +12,7 @@ const call = (args, cwd) => execFileSync(process.execPath, args, { encoding:'utf
 const [packed] = JSON.parse(call([npm,'pack','--json']))
 assert.equal(packed.id, name+'@'+version)
 assert.ok(packed.files.every(f => !/\.(mp4|webp)$/i.test(f.path)), 'Keep the film and poster on the website')
+assert.ok(packed.files.every(f => f.path !== 'scripts/build.js'), 'Do not ship build scripts that import devDependencies')
 assert.ok(packed.files.some(f => f.path === 'site/src/content/docs/handbook/quay.md'))
 assert.equal(packed.filename, 'charter-worlds-boss-fight-'+version+'.tgz')
 const archive = resolve(packed.filename)
@@ -29,5 +30,7 @@ for (const file of ['README.md','LICENSE','dist/boss-fight.html','docs/design.md
 }
 const page = readFileSync(join(root, 'dist/boss-fight.html'), 'utf8')
 assert.ok(!page.includes('<!--BRAND-->') && page.includes('viewBox="0 0 64 64"'))
+assert.ok(page.includes('http-equiv="Content-Security-Policy"'))
+assert.ok(page.includes('href="#main">Skip to main content</a>'))
 assert.ok(readFileSync(join(root,'README.md'),'utf8').includes('https://raw.githubusercontent.com/mcp-tool-shop-org/brand/main/logos/boss-fight/readme.png'))
 console.log('Installed offline and ran packaged CLI and JS API for',version)

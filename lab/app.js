@@ -44,9 +44,9 @@ function analyze() {
     ? 'The gun tracks Ellis, Pike, Ellis, reloads, then tracks Pike and Ellis. Repeat. Each hit costs one of two health. Pike can fire from 2–4. Two hits disable the gun. A shield works only at equal positions with a plate left.'
     : 'Thrust changes speed before movement. The gap changes by tug speed minus cutter speed. Fire at gap 1–3 after movement. Both volleys land together. A jink dodges a shot. At zero gap the cutter boards before escape. The standard cutter fires in predicted range, otherwise it favors pursuit.') +
     '</p><p>All player lines from the start against the default opponent. Counts include every legal continuation. These counts depend on branching. They cannot estimate player odds.</p>' +
-    '<table><tr><th>Opening</th><th>Rescues</th><th>Lines</th><th>Best score</th></tr>' +
+    '<table><caption>Opening move analysis</caption><thead><tr><th scope="col">Opening</th><th scope="col">Rescues</th><th scope="col">Lines</th><th scope="col">Best score</th></tr></thead><tbody>' +
     result.openings.map(o => '<tr><td>'+o.line[0]+'</td><td>'+o.wins+'</td><td>'+o.paths+'</td><td>'+o.score+'</td></tr>').join('') +
-    '</table><p>'+(ground?'100 for both out, 10 per health, 1 per plate or round and 3 for disabling the gun.':'200 for delivery or 100 for escape alone, 10 per hull, 1 per fuel or round and 5 for disabling the cutter.')+
+    '</tbody></table><p>'+(ground?'100 for both out, 10 per health, 1 per plate or round and 3 for disabling the gun.':'200 for delivery or 100 for escape alone, 10 per hull, 1 per fuel or round and 5 for disabling the cutter.')+
     '</p><p>One highest-scoring line &nbsp; '+result.line.join(' → ')+'</p>' +
     (owner ? '<p><strong>What if the tug comes first?</strong> Give 100 for reaching safety, 10 per remaining hull and one for delivery. With the same opponent, one top line is '+owner.line.join(' → ')+'.</p>' : '')
 }

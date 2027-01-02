@@ -2,6 +2,11 @@
 @import "@mcptoolshop/site-theme/styles/theme.css";
 @source "../../node_modules/@mcptoolshop/site-theme";
 
+:root {
+  /* WCAG 2.2 SC 1.4.11 (>= 3.0:1) control border contrast on #081117 */
+  --color-edge: #6b858f;
+}
+
 header > a:first-child > span[aria-hidden] {
   background: center / contain no-repeat url("../../../docs/mark.svg");
   color: transparent;
